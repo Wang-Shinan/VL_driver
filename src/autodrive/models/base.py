@@ -16,6 +16,7 @@ from typing import Any, Optional
 
 from omegaconf import DictConfig
 
+from autodrive.data.visual import VisualSample
 from autodrive.registry import Registry
 
 MODELS: Registry["type[ModelAdapter]"] = Registry("models")
@@ -51,13 +52,14 @@ class ModelAdapter(ABC):
     def build_messages(
         self,
         user_text: str,
-        image_paths: list[str],
+        visual: VisualSample,
         assistant_text: Optional[str] = None,
     ) -> list[dict]:
-        """把 (问题文本 + 图片列表[, 答案]) 组装成该模型的 chat messages。
+        """把 (问题文本 + VisualSample[, 答案]) 组装成该模型的 chat messages。
 
-        负责把 sharegpt 的 ``<image>`` 占位替换为该模型期望的图像 content 项。
-        训练时传 assistant_text，推理时不传。
+        adapter 只决定"如何呈现"：把 visual 里的图片/时序帧转成该模型期望的 content
+        （Qwen: image / video 项；视频原生模型走 frames）。"采哪些像素"已由 data/visual.py 决定。
+        视频不支持的模型应降级为关键帧多图或明确报错。训练时传 assistant_text，推理时不传。
         """
         raise NotImplementedError
 

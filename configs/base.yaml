@@ -8,10 +8,16 @@ data:
   sharegpt_dir: ~/Desktop/suscape_qa_sharegpt
   scenes_dir: ~/Desktop/suscape_scenes
   data_root: ./data
-  num_images: 6                  # 多视角张数（单图任务设 1）
   fix_paths: true
   balance: none                  # none | upsample | downsample
   format: sharegpt               # sharegpt | ms_swift
+  use_text: true                 # Exp7：是否保留速度/导航辅助文本（false=仅图像）
+  vision:                        # Exp5：视觉输入（采哪些像素），见 data/visual.py
+    mode: multiview              # single | multiview | video | multiview_video
+    views: [front, front_right, front_left, rear, rear_left, rear_right]
+    num_frames: 1                # >1 即时序；窗口严格截止于锚点（不取未来帧）
+    frame_stride: 1              # 时序抽帧步长
+    fps: 2.0                     # 喂给模型的视频 fps（video 模式用）
 
 model:
   adapter: qwen2_5_vl            # 对应 autodrive.models 注册名

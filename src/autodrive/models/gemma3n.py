@@ -12,6 +12,7 @@ from typing import Any, Optional
 
 from omegaconf import DictConfig
 
+from autodrive.data.visual import VisualSample
 from autodrive.models.base import MODELS, ModelAdapter
 
 
@@ -25,7 +26,7 @@ class Gemma3nAdapter(ModelAdapter):
         raise NotImplementedError("TODO(P6): 用户下载模型后填写")
 
     def build_messages(
-        self, user_text: str, image_paths: list[str], assistant_text: Optional[str] = None
+        self, user_text: str, visual: VisualSample, assistant_text: Optional[str] = None
     ) -> list[dict]:
         raise NotImplementedError("TODO(P6)")
 

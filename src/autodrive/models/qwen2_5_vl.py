@@ -15,9 +15,8 @@ from typing import Any, Optional
 
 from omegaconf import DictConfig
 
+from autodrive.data.visual import VisualSample
 from autodrive.models.base import MODELS, ModelAdapter
-
-CAMERA_NAMES = ["front", "front_right", "front_left", "rear", "rear_left", "rear_right"]
 
 
 @MODELS.register("qwen2_5_vl")
@@ -39,9 +38,11 @@ class Qwen25VLAdapter(ModelAdapter):
         raise NotImplementedError("TODO(P1)")
 
     def build_messages(
-        self, user_text: str, image_paths: list[str], assistant_text: Optional[str] = None
+        self, user_text: str, visual: VisualSample, assistant_text: Optional[str] = None
     ) -> list[dict]:
-        # TODO(P1): 迁移 legacy/train_q6.py::__getitem__ 的 <image> 替换逻辑
+        # TODO(P1): visual.images -> {"type":"image","image":path}
+        #           visual.frames -> {"type":"video","video":[帧...], "fps":visual.fps}
+        #           （Qwen 的 process_vision_info 原生支持 image / video 两种）
         raise NotImplementedError("TODO(P1)")
 
     def process_vision_info(self, messages: list[dict]) -> Any:
@@ -52,10 +53,4 @@ class Qwen25VLAdapter(ModelAdapter):
         self, processor: Any, messages: list[dict], max_length: int, for_training: bool = True
     ) -> dict:
         # TODO(P1): 迁移 legacy/train_q6.py::__getitem__ 的编码 + loss-mask 段
-        raise NotImplementedError("TODO(P1)")
-
-    @staticmethod
-    def load_six_views(front_path: str) -> list[Optional[str]]:
-        """由 front 相机路径推断同场景 6 视角图片；缺失则回退（迁移自 legacy）。"""
-        # TODO(P1): 迁移 legacy/train_q6.py::SuScapeQ6Dataset._load_images
         raise NotImplementedError("TODO(P1)")
