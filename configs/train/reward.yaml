@@ -1,0 +1,8 @@
+train:
+  algo: reward        # 训练奖励模型（供评估 / 未来 PPO）
+  epochs: 1
+  batch_size: 1
+  grad_accum: 16
+  lr: 1.0e-5
+  max_length: 2048
+  preference_data: ./data/q6/q6_pref.json

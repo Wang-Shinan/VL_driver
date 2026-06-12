@@ -1,0 +1,20 @@
+# 运行时生成
+data/
+output/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# 环境
+.venv/
+.env
+
+# OS
+.DS_Store

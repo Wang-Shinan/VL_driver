@@ -1,0 +1,6 @@
+# 占位：用户下载模型后填 path，并在 src/autodrive/models/kimi_vl.py 完成适配器。
+model:
+  adapter: kimi_vl
+  path: null            # TODO: 本地权重目录或 HF id（需 trust_remote_code）
+  dtype: bf16
+  attn_impl: eager

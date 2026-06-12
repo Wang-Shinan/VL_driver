@@ -1,0 +1,6 @@
+peft:
+  method: lora
+  rank: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: null   # null -> adapter.default_lora_targets

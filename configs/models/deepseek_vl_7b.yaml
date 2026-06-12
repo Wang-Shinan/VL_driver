@@ -1,0 +1,6 @@
+# 占位：用户下载模型后填 path，并在 src/autodrive/models/deepseek_vl.py 完成适配器。
+model:
+  adapter: deepseek_vl
+  path: null            # TODO: 本地权重目录或 HF id
+  dtype: bf16
+  attn_impl: eager

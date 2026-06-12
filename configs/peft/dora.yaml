@@ -1,0 +1,6 @@
+peft:
+  method: dora           # LoRA + 权重分解（use_dora=True）
+  rank: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: null

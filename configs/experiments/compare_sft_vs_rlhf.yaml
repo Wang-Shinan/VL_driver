@@ -1,0 +1,12 @@
+# 对比实验组示例：固定模型 + LoRA，对比 SFT 与各偏好类 RLHF 方法。
+experiment:
+  name: compare_sft_vs_rlhf
+  base:
+    defaults: [models/qwen2_5_vl_7b, peft/lora]
+    data: {task: q6}
+  runs:
+    - {name: sft,  defaults: [train/sft]}
+    - {name: dpo,  defaults: [train/dpo]}
+    - {name: orpo, defaults: [train/orpo]}
+    - {name: kto,  defaults: [train/kto]}
+  output_root: ./output/experiments/compare_sft_vs_rlhf

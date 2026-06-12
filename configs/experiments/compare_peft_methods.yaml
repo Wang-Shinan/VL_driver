@@ -1,0 +1,14 @@
+# 对比实验组示例：固定 Qwen2.5-VL-7B + q6 + SFT，扫不同 PEFT 方法。
+# 由 `autodrive experiment --config ...` 消费；每个 runs 条目是一次完整 train→infer→eval，
+# 最后自动汇总成对比表 + 图。
+experiment:
+  name: compare_peft_methods
+  base:
+    defaults: [models/qwen2_5_vl_7b, train/sft]
+    data: {task: q6}
+  runs:
+    - {name: lora,  defaults: [peft/lora]}
+    - {name: qlora, defaults: [peft/qlora]}
+    - {name: dora,  defaults: [peft/dora]}
+    - {name: ia3,   defaults: [peft/ia3]}
+  output_root: ./output/experiments/compare_peft_methods

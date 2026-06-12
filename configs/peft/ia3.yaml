@@ -1,0 +1,4 @@
+peft:
+  method: ia3            # 参数量最小，缩放向量注入
+  target_modules: null
+  feedforward_modules: null   # null -> 由 builder 取 adapter 默认

@@ -1,0 +1,43 @@
+# 全局默认配置。所有实验配置以此为底座，逐层覆盖。
+# 合并顺序: base <- models/* <- peft/* <- train/* <- CLI --set
+
+seed: 42
+
+data:
+  task: q6                       # q6 | q6_simple | q3 | q4
+  sharegpt_dir: ~/Desktop/suscape_qa_sharegpt
+  scenes_dir: ~/Desktop/suscape_scenes
+  data_root: ./data
+  num_images: 6                  # 多视角张数（单图任务设 1）
+  fix_paths: true
+  balance: none                  # none | upsample | downsample
+  format: sharegpt               # sharegpt | ms_swift
+
+model:
+  adapter: qwen2_5_vl            # 对应 autodrive.models 注册名
+  path: null                     # 本地目录或 HF id；由 models/*.yaml 填
+  max_pixels: 1003520
+  min_pixels: 250880
+  attn_impl: eager               # eager | sdpa | flash_attention_2
+  dtype: bf16                    # bf16 | fp16 | fp32（CPU 自动退 fp32）
+  device_map: auto               # auto | null(CPU)
+  lora_path: null                # 推理时加载的 LoRA 权重
+
+peft:
+  method: lora                   # lora | qlora | dora | ia3 | none
+  rank: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: null           # null -> adapter.default_lora_targets
+
+train:
+  algo: sft                      # sft | dpo | orpo | kto | reward
+  output_dir: ./output/run
+  epochs: 3
+  batch_size: 1
+  grad_accum: 16
+  lr: 2.0e-4
+  warmup_ratio: 0.05
+  max_length: 2048
+  gradient_checkpointing: true
+  logging_steps: 5
