@@ -47,3 +47,5 @@ train:
   max_length: 2048
   gradient_checkpointing: true
   logging_steps: 5
+  dataloader_num_workers: 0      # 多图/视频训练可设 4-8；macOS/小数据冒烟保持 0 更稳
+  dataloader_pin_memory: false   # CUDA 训练可设 true，CPU/调试保持 false

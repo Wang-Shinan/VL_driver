@@ -49,3 +49,5 @@ def test_config_merge():
     assert cfg.model.adapter == "qwen2_5_vl"
     assert cfg.peft.method == "lora"
     assert cfg.train.algo == "sft"
+    assert cfg.model.attn_impl == "eager"
+    assert cfg.train.dataloader_num_workers == 0

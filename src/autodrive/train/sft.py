@@ -69,8 +69,8 @@ def train_sft(cfg: DictConfig) -> None:
         gradient_checkpointing=bool(cfg.train.get("gradient_checkpointing", True)),
         report_to="none",
         remove_unused_columns=False,
-        dataloader_num_workers=0,
-        dataloader_pin_memory=False,
+        dataloader_num_workers=int(cfg.train.get("dataloader_num_workers", 0)),
+        dataloader_pin_memory=bool(cfg.train.get("dataloader_pin_memory", False)),
     )
     try:
         training_args = TrainingArguments(**args_kwargs)

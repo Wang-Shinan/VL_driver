@@ -38,9 +38,13 @@ class Gemma3nAdapter(ModelAdapter):
 
         processor = AutoProcessor.from_pretrained(model_path, trust_remote_code=True)
         kwargs = {"device_map": cfg.model.get("device_map", "auto") if has_cuda else None, "trust_remote_code": True}
+        attn_impl = cfg.model.get("attn_impl")
+        if attn_impl:
+            kwargs["attn_implementation"] = str(attn_impl)
         try:
             model = AutoModelForMultimodalLM.from_pretrained(model_path, dtype=dtype, **kwargs)
         except TypeError:
+            kwargs.pop("attn_implementation", None)
             model = AutoModelForMultimodalLM.from_pretrained(model_path, torch_dtype=dtype, **kwargs)
         if not has_cuda:
             model.to("cpu")
