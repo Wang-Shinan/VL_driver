@@ -6,6 +6,8 @@ PPO 作为 stretch goal，暂不实现（见文末 TODO）。
 
 from __future__ import annotations
 
+from autodrive.data.collator import collate_multimodal
+from autodrive.data.visual import build_visual_sample
 from omegaconf import DictConfig
 from torch.utils.data import Dataset
 
@@ -32,9 +34,7 @@ def train_preference(cfg: DictConfig) -> None:
     from tqdm.auto import tqdm
 
     from autodrive.config import save_config
-    from autodrive.data.collator import collate_multimodal
     from autodrive.data.preference import build_q6_pref
-    from autodrive.data.visual import build_visual_sample
     from autodrive.models import get_adapter
     from autodrive.peft_methods import build_peft_config
 
