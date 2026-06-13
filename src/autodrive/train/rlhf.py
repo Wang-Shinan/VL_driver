@@ -78,13 +78,14 @@ def train_preference(cfg: DictConfig) -> None:
     optimizer = torch.optim.AdamW(model.parameters(), lr=float(cfg.train.lr))
     max_steps = int(cfg.train.get("max_steps", -1))
     epochs = float(cfg.train.epochs)
-    total_steps = max_steps if max_steps > 0 else math.ceil(len(loader) * epochs)
     grad_accum = int(cfg.train.grad_accum)
+    total_steps = max_steps if max_steps > 0 else math.ceil(len(loader) * epochs / grad_accum)
     beta = float(cfg.train.get("beta", 0.1))
-    step = 0
+    update_step = 0
+    micro_step = 0
     optimizer.zero_grad(set_to_none=True)
     progress = tqdm(total=total_steps)
-    while step < total_steps:
+    while update_step < total_steps:
         for batch in loader:
             chosen = _to_device(batch["chosen"], model.device)
             rejected = _to_device(batch["rejected"], model.device)
@@ -94,24 +95,22 @@ def train_preference(cfg: DictConfig) -> None:
             rejected_logp = -rejected_loss
             loss = chosen_loss - beta * F.logsigmoid(chosen_logp - rejected_logp)
             (loss / grad_accum).backward()
-            if (step + 1) % grad_accum == 0:
+            micro_step += 1
+            if micro_step % grad_accum == 0:
                 torch.nn.utils.clip_grad_norm_(model.parameters(), float(cfg.train.get("max_grad_norm", 1.0)))
                 optimizer.step()
                 optimizer.zero_grad(set_to_none=True)
-            step += 1
-            progress.update(1)
-            if step % int(cfg.train.get("logging_steps", 5)) == 0:
+                update_step += 1
+                progress.update(1)
+            if update_step and update_step % int(cfg.train.get("logging_steps", 5)) == 0:
                 progress.set_postfix(
                     loss=f"{float(loss.detach().cpu()):.4f}",
                     chosen=f"{float(chosen_loss.detach().cpu()):.4f}",
                     rejected=f"{float(rejected_loss.detach().cpu()):.4f}",
                 )
-            if step >= total_steps:
+            if update_step >= total_steps:
                 break
     progress.close()
-    if step % grad_accum:
-        optimizer.step()
-        optimizer.zero_grad(set_to_none=True)
     model.save_pretrained(str(out / "final"))
     processor.save_pretrained(str(out / "final"))
     print(f"[DONE] ORPO 模型已保存: {out / 'final'}")
