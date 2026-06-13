@@ -26,7 +26,7 @@ experiment:
       alpha: 32
     train:
       epochs: 2
-      max_steps: 4070
+      max_steps: 254
       grad_accum: 16
       gradient_checkpointing: true
       eval_during_training: false
