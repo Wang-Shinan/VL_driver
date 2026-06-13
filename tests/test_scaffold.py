@@ -41,7 +41,6 @@ def test_cli_parser_builds():
     assert args.overrides == ["train.lr=1e-4"]
 
 
-@pytest.mark.skip(reason="TODO(P1): load_config 实现后启用")
 def test_config_merge():
     from autodrive.config import load_config
     cfg = load_config("configs/experiments/qwen7b_lora_sft.yaml")

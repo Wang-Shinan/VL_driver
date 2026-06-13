@@ -63,7 +63,11 @@ def main(argv: list[str] | None = None) -> int:
     elif args.command == "eval":
         from autodrive.eval.metrics import evaluate_q6, evaluate_generic, compare_models
         if args.compare_dirs:
+            if not args.compare_labels:
+                raise SystemExit("--compare-dirs 需要同时提供 --compare-labels")
             compare_models(args.compare_dirs, args.compare_labels, args.output_dir)
+        elif not args.predictions:
+            raise SystemExit("eval 需要 --predictions；或使用 --compare-dirs/--compare-labels")
         elif args.task == "q6":
             evaluate_q6(args.predictions, args.output_dir)
         else:

@@ -1,0 +1,39 @@
+# Exp5: visual input comparison. Video is last because it is slowest.
+
+experiment:
+  name: compare_visual_input
+  mode: zeroshot
+  skip_unavailable: true
+  prepare: true
+  base:
+    defaults: [models/qwen2_5_vl_3b, peft/lora, train/sft]
+    data:
+      task: q6
+    model:
+      path: /root/autodl-fs/hf_models/Qwen2.5-VL-3B-Instruct
+      max_pixels: 401408
+      min_pixels: 100352
+    infer:
+      split: test
+      max_new_tokens: 32
+      temperature: 0.0
+      prompt_style: q6_plan
+  runs:
+    - name: qwen3b_single_front
+      reuse_predictions: /root/autodl-fs/VL_driver/output/experiments/compare_model_size/qwen2_5_vl_3b_zeroshot/predictions.json
+      data:
+        vision:
+          mode: single
+    - name: qwen3b_multiview
+      data:
+        vision:
+          mode: multiview
+          views: [front, front_right, front_left, rear, rear_left, rear_right]
+    - name: qwen3b_video_front_4f
+      data:
+        vision:
+          mode: video
+          num_frames: 4
+          frame_stride: 1
+          fps: 2.0
+  output_root: /root/autodl-fs/VL_driver/output/experiments/compare_visual_input

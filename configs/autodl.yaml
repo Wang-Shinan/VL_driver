@@ -1,0 +1,12 @@
+# AutoDL 路径覆盖。可作为第二个 --config 的来源手动合并，或由 scripts/run_autodl.sh 注入。
+
+data:
+  sharegpt_dir: /root/autodl-fs/suscape_qa_sharegpt
+  scenes_dir: /root/autodl-fs/suscape_scenes
+  data_root: /root/autodl-fs/VL_driver/data
+
+model:
+  path: /root/autodl-fs/hf_models/Qwen2.5-VL-7B-Instruct
+
+train:
+  output_dir: /root/autodl-fs/VL_driver/output/qwen7b_lora_sft_q6

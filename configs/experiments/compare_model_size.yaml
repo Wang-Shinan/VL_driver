@@ -1,0 +1,33 @@
+# Exp1: zero-shot Qwen2.5-VL model size comparison (3B vs 7B).
+
+experiment:
+  name: compare_model_size
+  mode: zeroshot
+  skip_unavailable: true
+  prepare: true
+  base:
+    defaults: [peft/lora, train/sft]
+    data:
+      task: q6
+      vision:
+        mode: single
+    model:
+      max_pixels: 401408
+      min_pixels: 100352
+    train:
+      eval_during_training: false
+    infer:
+      split: test
+      max_new_tokens: 32
+      temperature: 0.0
+      prompt_style: q6_plan
+  runs:
+    - name: qwen2_5_vl_3b_zeroshot
+      defaults: [models/qwen2_5_vl_3b]
+      model:
+        path: /root/autodl-fs/hf_models/Qwen2.5-VL-3B-Instruct
+    - name: qwen2_5_vl_7b_zeroshot
+      defaults: [models/qwen2_5_vl_7b]
+      model:
+        path: /root/autodl-fs/hf_models/Qwen2.5-VL-7B-Instruct
+  output_root: /root/autodl-fs/VL_driver/output/experiments/compare_model_size

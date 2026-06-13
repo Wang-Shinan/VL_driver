@@ -1,6 +1,6 @@
-# 占位：用户下载模型后填 path，并在 src/autodrive/models/gemma3n.py 完成适配器。
 model:
   adapter: gemma3n
-  path: null            # TODO: 例如 google/gemma-3n-e4b-it 或本地目录
+  path: /root/autodl-fs/hf_models/gemma-4-E4B-it
   dtype: bf16
   attn_impl: eager
+  device_map: auto

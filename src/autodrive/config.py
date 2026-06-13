@@ -25,20 +25,37 @@ CONFIG_ROOT = Path(__file__).resolve().parents[2] / "configs"
 
 def load_config(path: str | Path, overrides: Sequence[str] | None = None) -> DictConfig:
     """加载一个实验配置，递归合并其 ``defaults`` 引用，再套用 CLI override。
-
-    TODO(P1):
-      1. 读取 base.yaml 作为底座
-      2. 若配置含 `defaults: [models/xxx, peft/lora, train/sft]`，按序 merge 进来
-      3. merge 入口配置自身
-      4. 套用 overrides（形如 ["train.lr=1e-4", "peft.rank=32"]）
-      5. OmegaConf.resolve 后返回
     """
-    raise NotImplementedError("TODO(P1): 实现多文件合并与 override")
+
+    cfg_path = _resolve_config_path(path)
+    base = OmegaConf.load(CONFIG_ROOT / "base.yaml")
+    entry = OmegaConf.load(cfg_path)
+    merged = OmegaConf.merge(base, _merge_defaults(entry), entry)
+    if "defaults" in merged:
+        del merged["defaults"]
+    if overrides:
+        merged = OmegaConf.merge(merged, OmegaConf.from_dotlist(list(overrides)))
+    OmegaConf.resolve(merged)
+    return merged
 
 
 def _merge_defaults(cfg: DictConfig) -> DictConfig:
     """处理 `defaults:` 列表，按顺序把子配置合并进来。"""
-    raise NotImplementedError("TODO(P1)")
+    merged = OmegaConf.create()
+    for item in cfg.get("defaults", []) or []:
+        child = _resolve_config_path(f"{item}.yaml" if not str(item).endswith(".yaml") else item)
+        merged = OmegaConf.merge(merged, OmegaConf.load(child))
+    return merged
+
+
+def _resolve_config_path(path: str | Path) -> Path:
+    p = Path(path).expanduser()
+    if p.is_file():
+        return p
+    candidate = CONFIG_ROOT / p
+    if candidate.is_file():
+        return candidate
+    raise FileNotFoundError(f"配置文件不存在: {path}")
 
 
 def save_config(cfg: DictConfig, path: str | Path) -> None:

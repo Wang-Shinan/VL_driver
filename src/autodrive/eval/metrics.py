@@ -11,16 +11,114 @@ from __future__ import annotations
 def evaluate_q6(predictions_path: str, output_dir: str) -> dict:
     """TODO(P3): 迁移 legacy/evaluate.py::evaluate_q6。
 
-    标签提取改调 autodrive.data.labels.extract_q6_label / parse_q6_components。
     """
-    raise NotImplementedError("TODO(P3)")
+    import json
+    from collections import Counter
+    from pathlib import Path
+
+    from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score
+
+    from autodrive.data.labels import PATH_LABELS, SPEED_LABELS, extract_q6_label, parse_q6_components
+    from autodrive.eval.plots import plot_confusion_matrix
+
+    data = json.loads(Path(predictions_path).read_text(encoding="utf-8"))
+    out = Path(output_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    pred_labels, gt_labels, speed_preds, speed_gts, path_preds, path_gts = [], [], [], [], [], []
+    parse_errors = 0
+    for item in data:
+        try:
+            gt = extract_q6_label(item.get("ground_truth", ""))
+            pred = extract_q6_label(item.get("prediction", ""))
+        except Exception:
+            gt, pred = "UNKNOWN, UNKNOWN", "UNKNOWN, UNKNOWN"
+            parse_errors += 1
+        pred_labels.append(pred)
+        gt_labels.append(gt)
+        sp, pp = parse_q6_components(pred)
+        sg, pg = parse_q6_components(gt)
+        speed_preds.append(sp)
+        speed_gts.append(sg)
+        path_preds.append(pp)
+        path_gts.append(pg)
+
+    joint_acc = accuracy_score(gt_labels, pred_labels) if gt_labels else 0.0
+    speed_acc = accuracy_score(speed_gts, speed_preds) if speed_gts else 0.0
+    path_acc = accuracy_score(path_gts, path_preds) if path_gts else 0.0
+    speed_f1 = f1_score(speed_gts, speed_preds, average="macro", zero_division=0) if speed_gts else 0.0
+    path_f1 = f1_score(path_gts, path_preds, average="macro", zero_division=0) if path_gts else 0.0
+    speed_target = [x for x in SPEED_LABELS if x in set(speed_gts + speed_preds)]
+    path_target = [x for x in PATH_LABELS if x in set(path_gts + path_preds)]
+    if len(speed_target) > 1:
+        plot_confusion_matrix(confusion_matrix(speed_gts, speed_preds, labels=speed_target), speed_target,
+                              "SPEED Decision", out / "cm_speed.png")
+    if len(path_target) > 1:
+        plot_confusion_matrix(confusion_matrix(path_gts, path_preds, labels=path_target), path_target,
+                              "PATH Decision", out / "cm_path.png")
+    top_joints = [x for x, _ in Counter(gt_labels).most_common(12)]
+    if len(top_joints) > 1:
+        plot_confusion_matrix(confusion_matrix(gt_labels, pred_labels, labels=top_joints), top_joints,
+                              "Joint SPEED+PATH", out / "cm_joint.png", figsize=(12, 10))
+    metrics = {
+        "joint_accuracy": joint_acc,
+        "speed_accuracy": speed_acc,
+        "path_accuracy": path_acc,
+        "speed_macro_f1": speed_f1,
+        "path_macro_f1": path_f1,
+        "total_samples": len(data),
+        "parse_errors": parse_errors,
+        "speed_distribution_gt": dict(Counter(speed_gts)),
+        "speed_distribution_pred": dict(Counter(speed_preds)),
+        "path_distribution_gt": dict(Counter(path_gts)),
+        "path_distribution_pred": dict(Counter(path_preds)),
+        "speed_report": classification_report(speed_gts, speed_preds, labels=speed_target, zero_division=0, output_dict=True),
+        "path_report": classification_report(path_gts, path_preds, labels=path_target, zero_division=0, output_dict=True),
+    }
+    (out / "metrics.json").write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[DONE] Q6 评估完成: joint_acc={joint_acc:.4f}, speed_f1={speed_f1:.4f}, path_f1={path_f1:.4f}")
+    return metrics
 
 
 def evaluate_generic(predictions_path: str, output_dir: str) -> dict:
     """TODO(P3): 精确匹配评估（q4/通用）。"""
-    raise NotImplementedError("TODO(P3)")
+    import json
+    from pathlib import Path
+
+    data = json.loads(Path(predictions_path).read_text(encoding="utf-8"))
+    total = len(data)
+    exact = sum(
+        1 for item in data
+        if item.get("prediction", "").strip().lower() == item.get("ground_truth", "").strip().lower()
+    )
+    metrics = {"exact_match": exact / total if total else 0.0, "total_samples": total}
+    out = Path(output_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "metrics.json").write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
+    return metrics
 
 
 def compare_models(results_dirs: list[str], labels: list[str], output_dir: str) -> None:
     """TODO(P3): 汇总多个 metrics.json -> 对比表 + comparison.png。"""
-    raise NotImplementedError("TODO(P3)")
+    import json
+    from pathlib import Path
+
+    if labels is None or len(labels) != len(results_dirs):
+        raise ValueError("--compare-labels 数量必须与 --compare-dirs 一致")
+    out = Path(output_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for d, label in zip(results_dirs, labels):
+        path = Path(d) / "metrics.json"
+        if path.exists():
+            item = json.loads(path.read_text(encoding="utf-8"))
+            item["_label"] = label
+            rows.append(item)
+        else:
+            print(f"[WARN] 未找到指标文件: {path}")
+    if not rows:
+        raise FileNotFoundError("没有找到任何 metrics.json")
+    (out / "comparison.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
+    from autodrive.eval.plots import plot_comparison
+
+    plot_comparison(rows, str(out))
+    print(f"[DONE] 对比完成: {out}")

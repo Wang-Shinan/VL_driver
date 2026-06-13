@@ -85,6 +85,11 @@ class ModelAdapter(ABC):
         """把 assistant_marker 之前的所有 label 置为 -100（只对回复算 loss）。
 
         默认实现可被子类复用（逻辑迁移自 legacy/train_q6.py 的 loss-mask 段）。
-        TODO(P1): 迁移实现。
         """
-        raise NotImplementedError("TODO(P1): 迁移自 legacy/train_q6.py")
+        marker = tokenizer.encode(self.assistant_marker, add_special_tokens=False)
+        ids = input_ids.tolist() if hasattr(input_ids, "tolist") else list(input_ids)
+        for i in range(len(ids) - len(marker), -1, -1):
+            if ids[i : i + len(marker)] == marker:
+                labels[: i + len(marker)] = -100
+                break
+        return labels

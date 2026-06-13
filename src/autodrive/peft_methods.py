@@ -15,8 +15,6 @@ config 中::
 
 from __future__ import annotations
 
-from typing import Optional
-
 from omegaconf import DictConfig
 
 from autodrive.registry import Registry
@@ -27,18 +25,49 @@ PEFT_BUILDERS: Registry = Registry("peft")
 def build_peft_config(cfg: DictConfig, default_targets: list[str]):
     """按 cfg.peft.method 取对应 builder，生成 PeftConfig（method='none' 时返回 None）。
 
-    TODO(P2):
-      - lora : peft.LoraConfig(r, lora_alpha, target_modules, lora_dropout, task_type=CAUSAL_LM)
-      - qlora: 同 lora（量化在加载侧），见 quantization_config_for
-      - dora : LoraConfig(..., use_dora=True)
-      - ia3  : peft.IA3Config(target_modules, feedforward_modules)
     """
-    raise NotImplementedError("TODO(P2)")
+    method = str(cfg.peft.method).lower()
+    if method == "none":
+        return None
+    targets = cfg.peft.target_modules or default_targets
+    if method in ("lora", "qlora", "dora"):
+        from peft import LoraConfig, TaskType
+
+        kwargs = {}
+        if method == "dora":
+            kwargs["use_dora"] = True
+        return LoraConfig(
+            r=int(cfg.peft.rank),
+            lora_alpha=int(cfg.peft.alpha),
+            target_modules=list(targets),
+            lora_dropout=float(cfg.peft.dropout),
+            bias="none",
+            task_type=TaskType.CAUSAL_LM,
+            **kwargs,
+        )
+    if method == "ia3":
+        from peft import IA3Config, TaskType
+
+        return IA3Config(
+            target_modules=list(targets),
+            feedforward_modules=["down_proj"],
+            task_type=TaskType.CAUSAL_LM,
+        )
+    raise ValueError(f"未知 PEFT 方法: {method}")
 
 
 def quantization_config_for(cfg: DictConfig):
     """QLoRA：返回 4-bit BitsAndBytesConfig；非量化方法返回 None。
-
-    TODO(P2): nf4 + bf16 compute dtype + double_quant
     """
-    raise NotImplementedError("TODO(P2)")
+
+    if str(cfg.peft.method).lower() != "qlora":
+        return None
+    import torch
+    from transformers import BitsAndBytesConfig
+
+    return BitsAndBytesConfig(
+        load_in_4bit=True,
+        bnb_4bit_quant_type="nf4",
+        bnb_4bit_use_double_quant=True,
+        bnb_4bit_compute_dtype=torch.bfloat16,
+    )
