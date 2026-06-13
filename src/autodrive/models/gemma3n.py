@@ -18,7 +18,9 @@ from autodrive.models.base import MODELS, ModelAdapter
 @MODELS.register("gemma3n")
 class Gemma3nAdapter(ModelAdapter):
     name = "gemma3n"
-    default_lora_targets = ["q_proj", "k_proj", "v_proj", "o_proj"]
+    # Gemma 4 wraps attention projections in Gemma4ClippableLinear; PEFT LoRA
+    # must target the underlying torch.nn.Linear child.
+    default_lora_targets = ["q_proj.linear", "k_proj.linear", "v_proj.linear", "o_proj.linear"]
     assistant_marker = "<|turn>model"
 
     def load(self, cfg: DictConfig) -> tuple[Any, Any]:
