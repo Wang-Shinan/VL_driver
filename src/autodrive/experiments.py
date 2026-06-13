@@ -77,6 +77,11 @@ def run_experiment(cfg: DictConfig) -> None:
     for key in ("data", "train", "infer"):
         if key in cfg:
             base_cfg = OmegaConf.merge(base_cfg, {key: cfg[key]})
+    # ``load_config`` starts from configs/base.yaml, so experiment configs always appear
+    # to have top-level data/train/infer values. Re-apply the experiment-local base body
+    # after those global path overrides so fields such as data.task, data.balance, and
+    # data.data_root declared under experiment.base are not reset to base.yaml defaults.
+    base_cfg = OmegaConf.merge(base_cfg, base_body)
 
     mode = str(exp.get("mode", "train_eval"))
 
