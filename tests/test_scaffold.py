@@ -51,3 +51,24 @@ def test_config_merge():
     assert cfg.train.algo == "sft"
     assert cfg.model.attn_impl == "eager"
     assert cfg.train.dataloader_num_workers == 0
+
+
+def test_balanced_subset_downsamples_each_label():
+    from autodrive.data.prepare import balance_data
+    rows = (
+        [{"id": f"a{i}", "_label": "KEEP, STRAIGHT"} for i in range(5)]
+        + [{"id": f"b{i}", "_label": "STOP, LEFT_TURN"} for i in range(3)]
+        + [{"id": "c0", "_label": "ACCELERATE, RIGHT_CHANGE"}]
+    )
+    out = balance_data(
+        rows,
+        "balanced_subset",
+        seed=7,
+        samples_per_label=2,
+        min_samples_per_label=2,
+    )
+    labels = [x["_label"] for x in out]
+    assert len(out) == 4
+    assert labels.count("KEEP, STRAIGHT") == 2
+    assert labels.count("STOP, LEFT_TURN") == 2
+    assert "ACCELERATE, RIGHT_CHANGE" not in labels

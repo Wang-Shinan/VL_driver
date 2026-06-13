@@ -9,7 +9,9 @@ data:
   scenes_dir: ~/Desktop/suscape_scenes
   data_root: ./data
   fix_paths: true
-  balance: none                  # none | upsample | downsample
+  balance: none                  # none | upsample | downsample | balanced_subset
+  samples_per_label: null        # balanced_subset: 每个联合标签最多抽多少条；null=按最小类
+  min_samples_per_label: 1       # balanced_subset: 少于该数量的标签组跳过
   format: sharegpt               # sharegpt | ms_swift
   use_text: true                 # Exp7：是否保留速度/导航辅助文本（false=仅图像）
   vision:                        # Exp5：视觉输入（采哪些像素），见 data/visual.py

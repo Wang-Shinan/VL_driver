@@ -31,7 +31,13 @@ def prepare(cfg) -> None:
     train, val, test = split_data(cleaned, seed=int(cfg.seed))
     balance = str(cfg.data.get("balance", "none"))
     if balance != "none":
-        train = balance_data(train, balance, int(cfg.seed))
+        train = balance_data(
+            train,
+            balance,
+            int(cfg.seed),
+            samples_per_label=cfg.data.get("samples_per_label"),
+            min_samples_per_label=cfg.data.get("min_samples_per_label"),
+        )
     out_dir = Path(str(cfg.data.data_root)).expanduser() / task
     out_dir.mkdir(parents=True, exist_ok=True)
     for split, rows in [("train", train), ("val", val), ("test", test)]:
@@ -45,6 +51,7 @@ def prepare(cfg) -> None:
         "test": len(test),
         "balance_strategy": balance,
         "label_distribution": dict(Counter(x.get("_label", "N/A") for x in cleaned)),
+        "train_label_distribution": dict(Counter(x.get("_label", "N/A") for x in train)),
     }
     (out_dir / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[DONE] 数据预处理完成: {out_dir}")
@@ -131,7 +138,13 @@ def split_data(data: list[dict], train_ratio: float = 0.8, val_ratio: float = 0.
     return rows[:n_train], rows[n_train : n_train + n_val], rows[n_train + n_val :]
 
 
-def balance_data(data: list[dict], strategy: str, seed: int) -> list[dict]:
+def balance_data(
+    data: list[dict],
+    strategy: str,
+    seed: int,
+    samples_per_label: int | None = None,
+    min_samples_per_label: int | None = None,
+) -> list[dict]:
     groups: dict[str, list[dict]] = {}
     for item in data:
         groups.setdefault(item.get("_label", "unknown"), []).append(item)
@@ -144,6 +157,29 @@ def balance_data(data: list[dict], strategy: str, seed: int) -> list[dict]:
     elif strategy == "downsample":
         target = min(len(v) for v in groups.values())
         out = [x for rows in groups.values() for x in rng.sample(rows, target)]
+    elif strategy == "balanced_subset":
+        available = [len(rows) for rows in groups.values()]
+        floor = int(min_samples_per_label or 1)
+        eligible = {label: rows for label, rows in groups.items() if len(rows) >= floor}
+        if not eligible:
+            raise ValueError(
+                f"balanced_subset 没有满足 min_samples_per_label={floor} 的标签组"
+            )
+        if samples_per_label is None:
+            target = min(len(rows) for rows in eligible.values())
+        else:
+            target = int(samples_per_label)
+        if target <= 0:
+            raise ValueError("samples_per_label 必须为正整数")
+        if target > min(available):
+            print(
+                "[WARN] balanced_subset target 超过最小标签组，"
+                "较小标签会使用全部样本，较大标签下采样"
+            )
+        out = []
+        for rows in eligible.values():
+            k = min(target, len(rows))
+            out.extend(rng.sample(rows, k))
     else:
         out = list(data)
     rng.shuffle(out)

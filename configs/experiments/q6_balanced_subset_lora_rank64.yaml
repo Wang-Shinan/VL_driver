@@ -1,0 +1,41 @@
+# Report run: Exp3 LoRA rank=64 on a fixed balanced q6 subset.
+
+experiment:
+  name: q6_balanced_subset_lora_rank64
+  mode: train_eval
+  skip_unavailable: true
+  prepare: true
+  base:
+    defaults: [models/qwen2_5_vl_3b, peft/lora, train/sft]
+    data:
+      task: q6
+      balance: balanced_subset
+      samples_per_label: 400
+      min_samples_per_label: 10
+      data_root: /root/autodl-fs/VL_driver/data_report/q6_balanced_subset_lora_rank64
+      vision:
+        mode: single
+    model:
+      path: /root/autodl-fs/hf_models/Qwen2.5-VL-3B-Instruct
+      max_pixels: 401408
+      min_pixels: 100352
+      attn_impl: sdpa
+    peft:
+      rank: 64
+      alpha: 128
+    train:
+      epochs: 1
+      max_steps: 300
+      grad_accum: 1
+      gradient_checkpointing: true
+      eval_during_training: false
+      dataloader_num_workers: 4
+      dataloader_pin_memory: true
+    infer:
+      split: test
+      max_new_tokens: 32
+      temperature: 0.0
+      prompt_style: q6_plan
+  runs:
+    - name: qwen3b_lora_rank64_balanced_subset
+  output_root: /root/autodl-fs/VL_driver/output/experiments/q6_balanced_subset_lora_rank64
