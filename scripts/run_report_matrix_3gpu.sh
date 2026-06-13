@@ -45,7 +45,7 @@ launch() {
 
 wait_batch() {
   local failed=0
-  for pid_file in "$LOG_ROOT"/*.pid; do
+  for pid_file in "$LOG_ROOT"/q6_*.pid; do
     [ -f "$pid_file" ] || continue
     local pid
     pid="$(cat "$pid_file")"
