@@ -29,7 +29,7 @@ launch() {
 
 wait_batch() {
   local failed=0
-  for pid_file in "$LOG_ROOT"/*.pid; do
+  for pid_file in "$LOG_ROOT"/qwen3b_*_2epoch.pid; do
     [ -f "$pid_file" ] || continue
     local pid
     pid="$(cat "$pid_file")"
