@@ -8,7 +8,7 @@ import random
 from collections import Counter
 from pathlib import Path
 
-from autodrive.data.labels import extract_q6_label
+from autodrive.data.labels import extract_q6_label, parse_q6_components
 from autodrive.data.tasks import clean_task_data
 
 
@@ -17,6 +17,10 @@ def prepare(cfg) -> None:
     if task == "q6_reason":
         # 合并 q3(理由) + q6(决策)，同场景 id 对齐
         cleaned = build_q6_reason(Path(str(cfg.data.sharegpt_dir)).expanduser())
+        total_raw = len(cleaned)
+    elif task == "q6_cot_schema":
+        # 合并 q3(理由) + q6(决策)，目标答案直接使用结构化 CoT JSON。
+        cleaned = build_q6_cot_schema(Path(str(cfg.data.sharegpt_dir)).expanduser())
         total_raw = len(cleaned)
     else:
         qa_name = task.replace("_simple", "")
@@ -94,6 +98,57 @@ def build_q6_reason(sharegpt_dir: Path) -> list[dict]:
             ],
             "image": image,
             "_label": label,  # 用于分层划分 / 均衡 / 评测对齐
+        })
+    return cleaned
+
+
+def build_q6_cot_schema(sharegpt_dir: Path) -> list[dict]:
+    """q6_cot_schema 任务：训练模型先组织驾驶证据，再用 JSON schema 输出 q6 决策。
+
+    标注中的 q3 自由文本作为可用 reasoning seed；q6 标签仍是唯一评测目标。
+    这样训练/推理都使用同一套 schema，评测时再归一化到 ``<SPEED PATH PLAN>``。
+    """
+    q6 = json.loads((sharegpt_dir / "suscape_NQA_q6.json").read_text(encoding="utf-8"))
+    q3 = json.loads((sharegpt_dir / "suscape_NQA_q3.json").read_text(encoding="utf-8"))
+    reason_by: dict[str, str] = {}
+    for x in q3:
+        base = str(x.get("id", "")).rsplit("_q3", 1)[0]
+        convs = x.get("conversations") or []
+        if base and len(convs) >= 2:
+            reason_by[base] = (convs[1].get("value", "") or "").strip()
+
+    cleaned: list[dict] = []
+    for x in q6:
+        convs = x.get("conversations") or []
+        image = x.get("image") or ""
+        if len(convs) < 2 or not image:
+            continue
+        base = str(x.get("id", "")).rsplit("_q6", 1)[0]
+        label = extract_q6_label(convs[1].get("value", ""))
+        speed, path = parse_q6_components(label)
+        reason = reason_by.get(base, "")
+        answer = {
+            "objects": [],
+            "road_layout": "Use the visible lane geometry, drivable area, and planned route.",
+            "traffic_signals": "Use visible traffic lights, signs, crosswalks, and turn restrictions.",
+            "temporal_evidence": reason,
+            "risk_assessment": reason,
+            "speed_decision": speed,
+            "path_decision": path,
+        }
+        user = convs[0].get("value", "").rstrip() + (
+            "\nInspect relevant objects, road/lane layout, traffic lights/signs, temporal motion, "
+            "and safety risks. Return only valid JSON with fields: objects, road_layout, "
+            "traffic_signals, temporal_evidence, risk_assessment, speed_decision, path_decision."
+        )
+        cleaned.append({
+            "id": x.get("id", ""),
+            "conversations": [
+                {"from": "human", "value": user},
+                {"from": "gpt", "value": json.dumps(answer, ensure_ascii=False)},
+            ],
+            "image": image,
+            "_label": label,
         })
     return cleaned
 

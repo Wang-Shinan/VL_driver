@@ -1,0 +1,41 @@
+# Report run: Gemma E4B LoRA rank=32 on q6 balanced subset for 2 epochs.
+
+experiment:
+  name: gemma_e4b_balanced_subset_lora_rank32_2epoch
+  mode: train_eval
+  skip_unavailable: true
+  prepare: true
+  base:
+    defaults: [models/gemma3n_e4b, peft/lora, train/sft]
+    data:
+      task: q6
+      balance: balanced_subset
+      samples_per_label: 400
+      min_samples_per_label: 10
+      data_root: /root/autodl-fs/VL_driver/data_report/gemma_e4b_balanced_subset_lora_rank32_2epoch
+      use_text: true
+      vision:
+        mode: single
+    model:
+      path: /root/autodl-fs/hf_models/gemma-4-E4B-it
+      attn_impl: eager
+    peft:
+      rank: 32
+      alpha: 64
+    train:
+      epochs: 2
+      max_steps: 4070
+      grad_accum: 1
+      gradient_checkpointing: true
+      eval_during_training: false
+      dataloader_num_workers: 4
+      dataloader_pin_memory: true
+    infer:
+      split: test
+      max_new_tokens: 32
+      temperature: 0.0
+      prompt_style: q6_plan
+      save_every: 10
+  runs:
+    - name: gemma_e4b_lora_rank32_balanced_subset_2epoch
+  output_root: /root/autodl-fs/VL_driver/output/experiments/gemma_e4b_balanced_subset_lora_rank32_2epoch

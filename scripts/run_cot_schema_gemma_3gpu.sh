@@ -1,0 +1,72 @@
+#!/bin/bash
+set -euo pipefail
+
+cd /root/VL_driver
+source /root/miniconda3/etc/profile.d/conda.sh
+
+LOG_ROOT=/root/autodl-fs/VL_driver/output/experiments/cot_schema_gemma_3gpu
+mkdir -p "$LOG_ROOT"
+
+COMMON_SET=(
+  data.sharegpt_dir=/root/autodl-fs/suscape_qa_sharegpt
+  data.scenes_dir=/root/autodl-fs/suscape_scenes
+)
+
+launch() {
+  local gpu="$1"
+  local name="$2"
+  local config="$3"
+  local log="$LOG_ROOT/${name}.log"
+  echo "[$(date '+%F %T')] launch gpu=$gpu name=$name config=$config"
+  (
+    export CUDA_VISIBLE_DEVICES="$gpu"
+    conda run --no-capture-output -n base python -u -m autodrive.cli experiment \
+      --config "$config" \
+      --set "${COMMON_SET[@]}"
+  ) >"$log" 2>&1 &
+  echo $! >"$LOG_ROOT/${name}.pid"
+}
+
+wait_batch() {
+  local failed=0
+  for pid_file in "$LOG_ROOT"/*_2epoch.pid; do
+    [ -f "$pid_file" ] || continue
+    local pid
+    pid="$(cat "$pid_file")"
+    if ! wait "$pid"; then
+      echo "[ERROR] failed: $(basename "$pid_file" .pid), see $LOG_ROOT/$(basename "$pid_file" .pid).log"
+      failed=1
+    fi
+  done
+  return "$failed"
+}
+
+launch 0 qwen3b_video4f_cot_schema_2epoch configs/experiments/q6_cot_schema_3b_video4f_lora_rank16_2epoch.yaml
+launch 1 gemma_e4b_q6_lora_2epoch configs/experiments/gemma_e4b_balanced_subset_lora_rank32_2epoch.yaml
+launch 2 gemma_e4b_cot_schema_2epoch configs/experiments/gemma_e4b_cot_schema_lora_rank32_2epoch.yaml
+wait_batch
+
+conda run --no-capture-output -n base python scripts/summarize_experiments.py \
+  --experiments \
+    compare_model_size \
+    compare_zeroshot_vlms \
+    compare_text_ablation \
+    compare_label_format \
+    compare_visual_input \
+    q6_reason_3b_lora_balanced_single \
+    q6_reason_3b_lora_unbalanced_single \
+    q6_3b_lora_balanced_single \
+    q6_balanced_subset_lora_rank16 \
+    q6_balanced_subset_lora_rank32 \
+    q6_balanced_subset_lora_rank64 \
+    q6_balanced_subset_dora_rank32 \
+    gemma_e4b_balanced_subset_lora_rank32 \
+    qwen7b_temporal_cot_schema \
+    q6_balanced_subset_lora_rank16_2epoch \
+    q6_balanced_subset_dora_rank32_2epoch \
+    q6_cot_schema_3b_video4f_lora_rank16_2epoch \
+    gemma_e4b_balanced_subset_lora_rank32_2epoch \
+    gemma_e4b_cot_schema_lora_rank32_2epoch \
+  --output /root/autodl-fs/VL_driver/output/experiments/summary_latest.csv
+
+echo "[$(date '+%F %T')] cot schema + gemma runs done"

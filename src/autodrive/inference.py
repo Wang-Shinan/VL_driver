@@ -107,7 +107,7 @@ def run_inference(cfg: DictConfig) -> None:
         if not bool(cfg.data.get("use_text", True)):
             user_text = "Analyze the driving scene and predict the SPEED and PATH plan."
         _style = str(cfg.get("infer", {}).get("prompt_style", "q6_plan"))
-        if str(cfg.data.task) in ("q6", "q6_simple", "q6_reason"):
+        if str(cfg.data.task) in ("q6", "q6_simple", "q6_reason", "q6_cot_schema"):
             if _style in ("q6_cot", "q6_temporal_cot_schema"):
                 user_text = _q6_temporal_cot_prompt(
                     user_text,

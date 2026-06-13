@@ -26,7 +26,7 @@ def rebuild_experiment(exp_dir: Path) -> None:
         if not pred.exists():
             print(f"[SKIP] missing predictions: {pred}")
             continue
-        if task in ("q6", "q6_simple", "q6_reason"):
+        if task in ("q6", "q6_simple", "q6_reason", "q6_cot_schema"):
             evaluate_q6(str(pred), str(eval_dir))
         else:
             evaluate_generic(str(pred), str(eval_dir))
