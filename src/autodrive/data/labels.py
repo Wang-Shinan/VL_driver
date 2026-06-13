@@ -19,6 +19,8 @@ UNPARSED = "UNPARSED"
 
 _SPEED_MAP = {
     "maintain the current speed": "KEEP",
+    "maintain current speed": "KEEP",
+    "maintain speed": "KEEP",
     "keep": "KEEP",
     "accelerate": "ACCELERATE",
     "decelerate": "DECELERATE",

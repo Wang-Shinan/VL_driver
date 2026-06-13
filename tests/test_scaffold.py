@@ -28,6 +28,7 @@ def test_labels_dedup_consistency():
     """标签规范化是项目唯一权威实现；锁定关键样例行为。"""
     from autodrive.data.labels import UNPARSED, extract_q6_label, normalize_q6_label, parse_q6_components
     assert extract_q6_label("<SPEED PATH PLAN>maintain the current speed, go straight</SPEED PATH PLAN>") == "KEEP, STRAIGHT"
+    assert extract_q6_label("maintain speed, straight", strict=True) == "KEEP, STRAIGHT"
     assert normalize_q6_label("stop the car, turn left") == "STOP, LEFT_TURN"
     assert normalize_q6_label("accelerate, change to the right lane") == "ACCELERATE, RIGHT_CHANGE"
     assert normalize_q6_label("SPEED, PATH", strict=True) == f"{UNPARSED}, {UNPARSED}"
