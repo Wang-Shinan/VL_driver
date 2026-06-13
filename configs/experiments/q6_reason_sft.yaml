@@ -1,0 +1,12 @@
+# q6_reason：带理由的 q6（q3 解释 ⊕ q6 决策），LoRA SFT。
+# 任务写在配置里（而非 --set），避免 run_autodl.sh 末尾再追加 --set 时把 data.task 覆盖掉。
+defaults:
+  - models/qwen2_5_vl_7b
+  - peft/lora
+  - train/sft
+
+data:
+  task: q6_reason
+  balance: upsample        # 少数类上采样，缓解 86%/88% 长尾
+train:
+  output_dir: ./output/q6_reason_sft

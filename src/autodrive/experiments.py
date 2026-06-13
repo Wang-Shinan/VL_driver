@@ -148,7 +148,7 @@ def run_experiment(cfg: DictConfig) -> None:
             run_inference(run_cfg)
         eval_dir = run_dir / "eval"
         print(f"[EXPERIMENT] eval: {run_name}")
-        if str(run_cfg.data.task) in ("q6", "q6_simple"):
+        if str(run_cfg.data.task) in ("q6", "q6_simple", "q6_reason"):
             evaluate_q6(str(run_cfg.infer.output_path), str(eval_dir))
         else:
             evaluate_generic(str(run_cfg.infer.output_path), str(eval_dir))

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from autodrive.data.labels import extract_q6_label
 
-ALL_TASKS = ["q1", "q2", "q3", "q4", "q5", "q5_front", "q6", "q6_simple", "q7", "q8", "q9"]
+ALL_TASKS = ["q1", "q2", "q3", "q4", "q5", "q5_front", "q6", "q6_simple", "q6_reason", "q7", "q8", "q9"]
 
 
 def clean_task_data(data: list[dict], task: str) -> list[dict]:

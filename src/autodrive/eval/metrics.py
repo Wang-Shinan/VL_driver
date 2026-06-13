@@ -18,25 +18,30 @@ def evaluate_q6(predictions_path: str, output_dir: str) -> dict:
 
     from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score
 
-    from autodrive.data.labels import PATH_LABELS, SPEED_LABELS, extract_q6_label, parse_q6_components
+    from autodrive.data.labels import (
+        PATH_LABELS,
+        SPEED_LABELS,
+        UNPARSED,
+        extract_q6_label,
+        parse_q6_components,
+    )
     from autodrive.eval.plots import plot_confusion_matrix
 
     data = json.loads(Path(predictions_path).read_text(encoding="utf-8"))
     out = Path(output_dir)
     out.mkdir(parents=True, exist_ok=True)
     pred_labels, gt_labels, speed_preds, speed_gts, path_preds, path_gts = [], [], [], [], [], []
-    parse_errors = 0
+    parse_errors = 0  # 预测中 SPEED 或 PATH 无法解析（占位词/乱码/空）的条数
     for item in data:
-        try:
-            gt = extract_q6_label(item.get("ground_truth", ""))
-            pred = extract_q6_label(item.get("prediction", ""))
-        except Exception:
-            gt, pred = "UNKNOWN, UNKNOWN", "UNKNOWN, UNKNOWN"
+        # GT 用宽容模式（标注永远规范）；预测用严格模式（不兜底，暴露真实失败）
+        gt = extract_q6_label(item.get("ground_truth", ""))
+        pred = extract_q6_label(item.get("prediction", ""), strict=True)
+        sp, pp = parse_q6_components(pred)
+        sg, pg = parse_q6_components(gt)
+        if sp == UNPARSED or pp == UNPARSED:
             parse_errors += 1
         pred_labels.append(pred)
         gt_labels.append(gt)
-        sp, pp = parse_q6_components(pred)
-        sg, pg = parse_q6_components(gt)
         speed_preds.append(sp)
         speed_gts.append(sg)
         path_preds.append(pp)
@@ -45,10 +50,16 @@ def evaluate_q6(predictions_path: str, output_dir: str) -> dict:
     joint_acc = accuracy_score(gt_labels, pred_labels) if gt_labels else 0.0
     speed_acc = accuracy_score(speed_gts, speed_preds) if speed_gts else 0.0
     path_acc = accuracy_score(path_gts, path_preds) if path_gts else 0.0
-    speed_f1 = f1_score(speed_gts, speed_preds, average="macro", zero_division=0) if speed_gts else 0.0
-    path_f1 = f1_score(path_gts, path_preds, average="macro", zero_division=0) if path_gts else 0.0
+    # macro-F1 只在真实类别上平均；UNPARSED 预测会拉低对应真值类的 recall，但不自成一类
+    speed_f1 = f1_score(speed_gts, speed_preds, labels=SPEED_LABELS, average="macro", zero_division=0) if speed_gts else 0.0
+    path_f1 = f1_score(path_gts, path_preds, labels=PATH_LABELS, average="macro", zero_division=0) if path_gts else 0.0
+    # 混淆矩阵把 UNPARSED 作为额外一列显示，便于看失败去了哪
     speed_target = [x for x in SPEED_LABELS if x in set(speed_gts + speed_preds)]
+    if UNPARSED in speed_preds:
+        speed_target.append(UNPARSED)
     path_target = [x for x in PATH_LABELS if x in set(path_gts + path_preds)]
+    if UNPARSED in path_preds:
+        path_target.append(UNPARSED)
     if len(speed_target) > 1:
         plot_confusion_matrix(confusion_matrix(speed_gts, speed_preds, labels=speed_target), speed_target,
                               "SPEED Decision", out / "cm_speed.png")
@@ -67,6 +78,9 @@ def evaluate_q6(predictions_path: str, output_dir: str) -> dict:
         "path_macro_f1": path_f1,
         "total_samples": len(data),
         "parse_errors": parse_errors,
+        "parse_failure_rate": parse_errors / len(data) if data else 0.0,
+        "unparsed_speed": speed_preds.count(UNPARSED),
+        "unparsed_path": path_preds.count(UNPARSED),
         "speed_distribution_gt": dict(Counter(speed_gts)),
         "speed_distribution_pred": dict(Counter(speed_preds)),
         "path_distribution_gt": dict(Counter(path_gts)),
@@ -74,8 +88,13 @@ def evaluate_q6(predictions_path: str, output_dir: str) -> dict:
         "speed_report": classification_report(speed_gts, speed_preds, labels=speed_target, zero_division=0, output_dict=True),
         "path_report": classification_report(path_gts, path_preds, labels=path_target, zero_division=0, output_dict=True),
     }
+    for label in SPEED_LABELS:
+        metrics[f"speed_recall_{label.lower()}"] = metrics["speed_report"].get(label, {}).get("recall", 0.0)
+    for label in PATH_LABELS:
+        metrics[f"path_recall_{label.lower()}"] = metrics["path_report"].get(label, {}).get("recall", 0.0)
     (out / "metrics.json").write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[DONE] Q6 评估完成: joint_acc={joint_acc:.4f}, speed_f1={speed_f1:.4f}, path_f1={path_f1:.4f}")
+    print(f"[DONE] Q6 评估: joint_acc={joint_acc:.4f}, speed_f1={speed_f1:.4f}, "
+          f"path_f1={path_f1:.4f}, parse_fail={parse_errors}/{len(data)}")
     return metrics
 
 

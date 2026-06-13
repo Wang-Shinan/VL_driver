@@ -8,17 +8,24 @@ import random
 from collections import Counter
 from pathlib import Path
 
+from autodrive.data.labels import extract_q6_label
 from autodrive.data.tasks import clean_task_data
 
 
 def prepare(cfg) -> None:
     task = str(cfg.data.task)
-    qa_name = task.replace("_simple", "")
-    src = Path(str(cfg.data.sharegpt_dir)).expanduser() / f"suscape_NQA_{qa_name}.json"
-    if not src.exists():
-        raise FileNotFoundError(f"找不到 QA 文件: {src}")
-    data = json.loads(src.read_text(encoding="utf-8"))
-    cleaned = clean_task_data(data, task)
+    if task == "q6_reason":
+        # 合并 q3(理由) + q6(决策)，同场景 id 对齐
+        cleaned = build_q6_reason(Path(str(cfg.data.sharegpt_dir)).expanduser())
+        total_raw = len(cleaned)
+    else:
+        qa_name = task.replace("_simple", "")
+        src = Path(str(cfg.data.sharegpt_dir)).expanduser() / f"suscape_NQA_{qa_name}.json"
+        if not src.exists():
+            raise FileNotFoundError(f"找不到 QA 文件: {src}")
+        data = json.loads(src.read_text(encoding="utf-8"))
+        cleaned = clean_task_data(data, task)
+        total_raw = len(data)
     if bool(cfg.data.get("fix_paths", True)):
         cleaned = fix_image_paths(cleaned, str(Path(str(cfg.data.scenes_dir)).expanduser()))
     train, val, test = split_data(cleaned, seed=int(cfg.seed))
@@ -31,7 +38,7 @@ def prepare(cfg) -> None:
         _save_sharegpt(rows, out_dir / f"{task}_{split}.json")
     stats = {
         "task": task,
-        "total_raw": len(data),
+        "total_raw": total_raw,
         "total_cleaned": len(cleaned),
         "train": len(train),
         "val": len(val),
@@ -41,6 +48,47 @@ def prepare(cfg) -> None:
     }
     (out_dir / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[DONE] 数据预处理完成: {out_dir}")
+
+
+def build_q6_reason(sharegpt_dir: Path) -> list[dict]:
+    """q6_reason 任务：把 q3 的自然语言理由拼到 q6 决策前，训练"先解释再决策"。
+
+    q3 与 q6 共享场景 id（scene-XXXX_N_qK）。目标答案形如：
+        <理由(来自 q3)>\\n<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>
+    结构化标签保留在**末尾**，评测时严格只取标签区，理由正文不会污染解析。
+    """
+    q6 = json.loads((sharegpt_dir / "suscape_NQA_q6.json").read_text(encoding="utf-8"))
+    q3 = json.loads((sharegpt_dir / "suscape_NQA_q3.json").read_text(encoding="utf-8"))
+    reason_by: dict[str, str] = {}
+    for x in q3:
+        base = str(x.get("id", "")).rsplit("_q3", 1)[0]
+        convs = x.get("conversations") or []
+        if base and len(convs) >= 2:
+            reason_by[base] = (convs[1].get("value", "") or "").strip()
+
+    cleaned: list[dict] = []
+    for x in q6:
+        convs = x.get("conversations") or []
+        image = x.get("image") or ""
+        if len(convs) < 2 or not image:
+            continue
+        base = str(x.get("id", "")).rsplit("_q6", 1)[0]
+        label = extract_q6_label(convs[1].get("value", ""))
+        reason = reason_by.get(base, "")
+        tagged = f"<SPEED PATH PLAN>{label}</SPEED PATH PLAN>"
+        answer = f"{reason}\n{tagged}" if reason else tagged
+        user = convs[0].get("value", "").rstrip() + \
+            "\nFirst briefly explain the key reason in one sentence, then give your decision."
+        cleaned.append({
+            "id": x.get("id", ""),
+            "conversations": [
+                {"from": "human", "value": user},
+                {"from": "gpt", "value": answer},
+            ],
+            "image": image,
+            "_label": label,  # 用于分层划分 / 均衡 / 评测对齐
+        })
+    return cleaned
 
 
 def fix_image_paths(data: list[dict], scenes_dir: str) -> list[dict]:

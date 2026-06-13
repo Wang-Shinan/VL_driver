@@ -44,11 +44,12 @@ def plot_comparison(metrics_list: list[dict], output_dir: str) -> None:
 
     labels = [m["_label"] for m in metrics_list]
     metrics_to_plot = [
-        ("joint_accuracy", "Joint Accuracy"),
-        ("speed_accuracy", "Speed Accuracy"),
-        ("path_accuracy", "Path Accuracy"),
         ("speed_macro_f1", "Speed Macro-F1"),
         ("path_macro_f1", "Path Macro-F1"),
+        ("parse_failure_rate", "Parse Failure"),
+        ("joint_accuracy", "Joint Accuracy"),
+        ("speed_recall_accelerate", "ACCEL Recall"),
+        ("path_recall_left_change", "Left Change Recall"),
     ]
     fig, axes = plt.subplots(1, len(metrics_to_plot), figsize=(5 * len(metrics_to_plot), 5))
     if len(metrics_to_plot) == 1:
