@@ -72,3 +72,29 @@ def test_balanced_subset_downsamples_each_label():
     assert labels.count("KEEP, STRAIGHT") == 2
     assert labels.count("STOP, LEFT_TURN") == 2
     assert "ACCELERATE, RIGHT_CHANGE" not in labels
+
+
+def test_schema_cot_prediction_normalizes_to_q6_tag():
+    from autodrive.inference import _normalize_schema_prediction
+
+    raw = """
+    {
+      "objects": ["lead vehicle", "traffic light"],
+      "road_layout": "straight lane",
+      "traffic_signals": "green light",
+      "temporal_evidence": "lead vehicle keeps distance",
+      "risk_assessment": "safe to maintain",
+      "speed_decision": "KEEP",
+      "path_decision": "STRAIGHT"
+    }
+    """
+    out = _normalize_schema_prediction(raw)
+    assert "<DRIVING REASONING>" in out
+    assert "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>" in out
+
+
+def test_schema_cot_prediction_repairs_enum_text():
+    from autodrive.inference import _normalize_schema_prediction
+
+    out = _normalize_schema_prediction("Final decision: DECELERATE and RIGHT_CHANGE.")
+    assert "<SPEED PATH PLAN>DECELERATE, RIGHT_CHANGE</SPEED PATH PLAN>" in out
