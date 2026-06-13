@@ -1,0 +1,40 @@
+{
+  "task": "q6",
+  "total_raw": 12912,
+  "total_cleaned": 12912,
+  "train": 2035,
+  "val": 1290,
+  "test": 1299,
+  "balance_strategy": "balanced_subset",
+  "label_distribution": {
+    "KEEP, STRAIGHT": 9752,
+    "KEEP, LEFT_CHANGE": 116,
+    "STOP, STRAIGHT": 1434,
+    "ACCELERATE, STRAIGHT": 44,
+    "DECELERATE, STRAIGHT": 177,
+    "KEEP, LEFT_TURN": 560,
+    "KEEP, RIGHT_TURN": 601,
+    "KEEP, RIGHT_CHANGE": 122,
+    "STOP, LEFT_TURN": 51,
+    "STOP, RIGHT_TURN": 24,
+    "STOP, LEFT_CHANGE": 8,
+    "DECELERATE, RIGHT_TURN": 14,
+    "DECELERATE, LEFT_TURN": 4,
+    "ACCELERATE, LEFT_CHANGE": 2,
+    "DECELERATE, RIGHT_CHANGE": 1,
+    "STOP, RIGHT_CHANGE": 2
+  },
+  "train_label_distribution": {
+    "KEEP, RIGHT_CHANGE": 97,
+    "KEEP, STRAIGHT": 400,
+    "KEEP, LEFT_TURN": 400,
+    "STOP, RIGHT_TURN": 19,
+    "KEEP, RIGHT_TURN": 400,
+    "STOP, STRAIGHT": 400,
+    "STOP, LEFT_TURN": 40,
+    "DECELERATE, STRAIGHT": 141,
+    "KEEP, LEFT_CHANGE": 92,
+    "ACCELERATE, STRAIGHT": 35,
+    "DECELERATE, RIGHT_TURN": 11
+  }
+}

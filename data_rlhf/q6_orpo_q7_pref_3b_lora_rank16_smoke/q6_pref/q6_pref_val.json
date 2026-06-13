@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "scene-000506_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000506/camera/front/1635410771.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000748_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 1 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000748/camera/front/1637291897.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-001010_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001010/camera/front/1638257631.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000096_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000096/camera/front/1631497638.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-001079_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001079/camera/front/1638260736.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000088_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000088/camera/front/1631497192.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000834_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000834/camera/front/1637311358.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000436_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000436/camera/front/1635389242.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000954_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 11 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000954/camera/front/1638245288.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000639_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000639/camera/front/1635852186.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000878_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 14 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_CHANGE</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000878/camera/front/1638240819.500.jpg",
+    "_label": "KEEP, RIGHT_CHANGE",
+    "_q7_outcome": "KEEP, RIGHT_CHANGE"
+  },
+  {
+    "id": "scene-000422_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000422/camera/front/1635388273.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-001010_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001010/camera/front/1638257634.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000748_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000748/camera/front/1637291904.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000892_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000892/camera/front/1638241382.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000897_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000897/camera/front/1638241563.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000407_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000407/camera/front/1635387191.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000259_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000259/camera/front/1632797619.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000963_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000963/camera/front/1638254577.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000664_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000664/camera/front/1635908845.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000933_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000933/camera/front/1638243346.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000061_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000061/camera/front/1630378911.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000251_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000251/camera/front/1632797031.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000368_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000368/camera/front/1632971514.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000833_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000833/camera/front/1637311286.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000230_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 9 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000230/camera/front/1632796034.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000354_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000354/camera/front/1632970473.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000982_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000982/camera/front/1638255891.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000951_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 14 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000951/camera/front/1638245165.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000144_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 10 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000144/camera/front/1631523831.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000382_7_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000382/camera/front/1632972583.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000086_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 8 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000086/camera/front/1630380145.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-001041_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001041/camera/front/1638258584.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000015_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000015/camera/front/1630374979.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000749_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, RIGHT_CHANGE</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000749/camera/front/1637291971.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-001057_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 11 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, LEFT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001057/camera/front/1638259194.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-001052_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 12 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001052/camera/front/1638259016.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000790_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000790/camera/front/1637306519.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000366_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000366/camera/front/1632971405.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000628_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000628/camera/front/1635851207.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000156_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000156/camera/front/1631618110.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000975_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000975/camera/front/1638255046.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000313_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000313/camera/front/1632800088.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000313_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000313/camera/front/1632800086.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000565_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, RIGHT_CHANGE</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000565/camera/front/1635820570.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000525_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000525/camera/front/1635758370.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000649_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 8 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000649/camera/front/1635906359.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000903_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000903/camera/front/1638241761.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000208_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 1 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000208/camera/front/1631621249.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000940_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 1 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000940/camera/front/1638244344.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000310_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000310/camera/front/1632799831.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000540_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000540/camera/front/1635762949.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000524_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000524/camera/front/1635758049.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000412_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, RIGHT_CHANGE</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000412/camera/front/1635387449.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000017_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000017/camera/front/1630375020.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000065_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, LEFT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000065/camera/front/1630379017.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000346_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000346/camera/front/1632817404.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000023_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000023/camera/front/1630375381.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000024_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000024/camera/front/1630375399.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000449_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000449/camera/front/1635390367.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000009_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 1 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000009/camera/front/1630374820.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000670_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000670/camera/front/1635909666.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000224_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000224/camera/front/1632795732.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000059_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000059/camera/front/1630378844.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-001079_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001079/camera/front/1638260735.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000223_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000223/camera/front/1632795624.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000355_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000355/camera/front/1632970572.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000767_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000767/camera/front/1637292908.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000737_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000737/camera/front/1637291454.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000885_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000885/camera/front/1638241091.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000762_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000762/camera/front/1637292521.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000342_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000342/camera/front/1632816831.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000664_7_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000664/camera/front/1635908843.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000006_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000006/camera/front/1630374752.500.jpg",
+    "_label": "ACCELERATE, STRAIGHT",
+    "_q7_outcome": "ACCELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000833_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000833/camera/front/1637311294.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-001075_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001075/camera/front/1638260022.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000088_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000088/camera/front/1631497188.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000346_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000346/camera/front/1632817407.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000414_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000414/camera/front/1635387584.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000452_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000452/camera/front/1635390525.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000819_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000819/camera/front/1637309555.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000008_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000008/camera/front/1630374803.500.jpg",
+    "_label": "ACCELERATE, STRAIGHT",
+    "_q7_outcome": "ACCELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000319_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 10 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000319/camera/front/1632815211.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-001022_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001022/camera/front/1638257906.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000116_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000116/camera/front/1631495781.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000894_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 8 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000894/camera/front/1638241426.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000412_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000412/camera/front/1635387453.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000885_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000885/camera/front/1638241089.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000885_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000885/camera/front/1638241093.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000166_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000166/camera/front/1631618465.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000222_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000222/camera/front/1632795591.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000106_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000106/camera/front/1631498234.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000136_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight and turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000136/camera/front/1631522764.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000029_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000029/camera/front/1630375715.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000029_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000029/camera/front/1630375718.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000174_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000174/camera/front/1631618751.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000244_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000244/camera/front/1632796846.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000262_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000262/camera/front/1632797675.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000349_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000349/camera/front/1632817608.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000856_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 11 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000856/camera/front/1638237073.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000207_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000207/camera/front/1631621233.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000198_7_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000198/camera/front/1631619888.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000329_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight and turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000329/camera/front/1632815803.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000372_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000372/camera/front/1632971791.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-001075_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001075/camera/front/1638260017.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000833_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000833/camera/front/1637311287.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000957_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000957/camera/front/1638245436.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000008_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000008/camera/front/1630374795.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000063_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_CHANGE</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000063/camera/front/1630378982.500.jpg",
+    "_label": "KEEP, RIGHT_CHANGE",
+    "_q7_outcome": "KEEP, RIGHT_CHANGE"
+  },
+  {
+    "id": "scene-000036_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000036/camera/front/1630376078.500.jpg",
+    "_label": "ACCELERATE, STRAIGHT",
+    "_q7_outcome": "ACCELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000922_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 12 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, LEFT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000922/camera/front/1638242570.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000767_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000767/camera/front/1637292911.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-001057_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 11 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001057/camera/front/1638259201.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000595_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight and turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000595/camera/front/1635841339.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000643_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000643/camera/front/1635852552.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-001070_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>ACCELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001070/camera/front/1638259854.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-001022_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001022/camera/front/1638257910.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000480_7_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000480/camera/front/1635407993.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000097_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000097/camera/front/1631497674.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000669_29_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000669/camera/front/1635909284.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000616_7_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 8 m/s, the navigation command is 'go straight and turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000616/camera/front/1635845813.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000107_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 1 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000107/camera/front/1631498258.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000060_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, LEFT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000060/camera/front/1630378867.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000018_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000018/camera/front/1630375048.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-000192_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000192/camera/front/1631619550.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000069_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000069/camera/front/1630379219.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000343_7_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000343/camera/front/1632817243.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000879_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, RIGHT_TURN</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000879/camera/front/1638240860.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000446_25_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 1 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000446/camera/front/1635390012.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000897_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000897/camera/front/1638241558.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000354_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000354/camera/front/1632970470.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000482_13_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000482/camera/front/1635408746.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000031_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000031/camera/front/1630375841.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-001062_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001062/camera/front/1638259418.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-001075_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001075/camera/front/1638260020.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000172_23_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000172/camera/front/1631618691.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000569_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 6 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000569/camera/front/1635820998.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  },
+  {
+    "id": "scene-001062_19_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 4 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001062/camera/front/1638259419.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000911_17_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight and turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000911/camera/front/1638242168.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000183_21_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 0 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>STOP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000183/camera/front/1631619000.500.jpg",
+    "_label": "STOP, STRAIGHT",
+    "_q7_outcome": "STOP, STRAIGHT"
+  },
+  {
+    "id": "scene-000917_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight and turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000917/camera/front/1638242297.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-001013_15_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 2 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-001013/camera/front/1638257707.500.jpg",
+    "_label": "KEEP, RIGHT_TURN",
+    "_q7_outcome": "KEEP, RIGHT_TURN"
+  },
+  {
+    "id": "scene-000031_11_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000031/camera/front/1630375839.500.jpg",
+    "_label": "KEEP, LEFT_TURN",
+    "_q7_outcome": "KEEP, LEFT_TURN"
+  },
+  {
+    "id": "scene-000332_9_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 7 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000332/camera/front/1632815984.500.jpg",
+    "_label": "KEEP, STRAIGHT",
+    "_q7_outcome": "KEEP, STRAIGHT"
+  },
+  {
+    "id": "scene-000151_27_q6",
+    "prompt": "<FRONT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\nYour current speed is 3 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE'</SPEED PATH PLAN>.\nPredict the driving plan for the next three seconds. Answer exactly as <SPEED PATH PLAN>SPEED, PATH</SPEED PATH PLAN>.",
+    "chosen": "<SPEED PATH PLAN>DECELERATE, STRAIGHT</SPEED PATH PLAN>",
+    "rejected": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+    "image": "/autodl-fs/data/coe201_suscape_extract/suscape_scenes/scene-000151/camera/front/1631617923.500.jpg",
+    "_label": "DECELERATE, STRAIGHT",
+    "_q7_outcome": "DECELERATE, STRAIGHT"
+  }
+]

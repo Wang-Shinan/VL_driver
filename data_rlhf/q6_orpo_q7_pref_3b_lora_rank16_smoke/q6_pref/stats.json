@@ -1,0 +1,7 @@
+{
+  "total_pairs": 1467,
+  "train": 1172,
+  "val": 145,
+  "test": 150,
+  "balance_strategy": "balanced_subset"
+}
