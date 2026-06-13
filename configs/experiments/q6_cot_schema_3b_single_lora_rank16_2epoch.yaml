@@ -1,0 +1,45 @@
+# CoT/schema SFT: Qwen2.5-VL-3B, single front image, tonight-friendly 2 epoch run.
+
+experiment:
+  name: q6_cot_schema_3b_single_lora_rank16_2epoch
+  mode: train_eval
+  skip_unavailable: true
+  prepare: true
+  base:
+    defaults: [models/qwen2_5_vl_3b, peft/lora, train/sft]
+    data:
+      task: q6_cot_schema
+      balance: balanced_subset
+      samples_per_label: 400
+      min_samples_per_label: 10
+      data_root: /root/autodl-fs/VL_driver/data_cot/q6_cot_schema_3b_single_lora_rank16_2epoch
+      use_text: true
+      vision:
+        mode: single
+    model:
+      path: /root/autodl-fs/hf_models/Qwen2.5-VL-3B-Instruct
+      max_pixels: 401408
+      min_pixels: 100352
+      attn_impl: sdpa
+    peft:
+      rank: 16
+      alpha: 32
+    train:
+      epochs: 2
+      max_steps: 4070
+      grad_accum: 16
+      gradient_checkpointing: true
+      eval_during_training: false
+      dataloader_num_workers: 4
+      dataloader_pin_memory: true
+    infer:
+      split: test
+      max_new_tokens: 256
+      temperature: 0.0
+      prompt_style: q6_temporal_cot_schema
+      schema_output: true
+      repetition_penalty: 1.05
+      save_every: 10
+  runs:
+    - name: qwen3b_single_lora_rank16_cot_schema_2epoch
+  output_root: /root/autodl-fs/VL_driver/output/experiments/q6_cot_schema_3b_single_lora_rank16_2epoch
