@@ -7,6 +7,7 @@ PPO 作为 stretch goal，暂不实现（见文末 TODO）。
 from __future__ import annotations
 
 from omegaconf import DictConfig
+from torch.utils.data import Dataset
 
 
 def train_preference(cfg: DictConfig) -> None:
@@ -27,7 +28,7 @@ def train_preference(cfg: DictConfig) -> None:
     import torch
     import torch.nn.functional as F
     from peft import PeftModel, get_peft_model
-    from torch.utils.data import DataLoader, Dataset
+    from torch.utils.data import DataLoader
     from tqdm.auto import tqdm
 
     from autodrive.config import save_config
