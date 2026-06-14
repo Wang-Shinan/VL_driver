@@ -1,197 +1,239 @@
-# 自动驾驶序列理解的多模态微调框架
+# Autodrive VLM
 
-基于 SuScape 数据集的自动驾驶**视频序列**行为理解与多模态微调实验框架。
-核心理念：**模型 × PEFT 方法 × 训练算法（SFT / RLHF）全部可插拔**，由 YAML 配置自由组合，
-做系统性对比实验。
+面向 SuScape 自动驾驶场景的多模态行为决策实验框架。项目把 **模型、视觉输入、标签格式、PEFT 方法、SFT/RLHF 训练算法** 都配置化，统一通过 `autodrive` CLI 运行，用于系统比较不同设置下的速度与路径决策能力。
 
-> 课程作业定位：中等难度的「图像/视频 + 辅助文本 → 行为分析」微调实验，重点是
-> **对比不同开源模型 / 不同微调设置在微调后的效果差异**，并分析视频理解任务的常见错误来源。
->
-> 重构进行中：架构骨架已就位（注册表 + 配置系统 + ModelAdapter + 统一 CLI）。
-> 旧实现暂存于 `legacy/`，迁移完成后删除。实现状态见下方「实现进度」。
+核心任务是 q6：给定车辆周围视觉输入、当前速度和导航信息，预测未来 3 秒的驾驶决策。
 
-## 架构
+- SPEED：`KEEP` / `ACCELERATE` / `DECELERATE` / `STOP`
+- PATH：`STRAIGHT` / `RIGHT_TURN` / `LEFT_TURN` / `RIGHT_CHANGE` / `LEFT_CHANGE`
 
-```
+## 当前结论
+
+本仓库已经完成端到端重构、严格评测、SFT/ORPO 实验矩阵与报告材料整理。最终结果见 [docs/results.md](docs/results.md)，课程报告见 [docs/report.pdf](docs/report.pdf)，演示稿见 [autodrive_presentation.pptx](autodrive_presentation.pptx)。
+
+评测口径非常重要：
+
+- 预测解析失败记为 `UNPARSED`，不再兜底成多数类。
+- 头条指标使用 `speed macro-F1`、`path macro-F1` 和少数类 recall。
+- `joint accuracy` 只作参考，因为测试集约 75% 是 `KEEP, STRAIGHT`，直接看 joint accuracy 会高估模型能力。
+
+当前最有代表性的结果如下，完整 28 个 run 见结果文档。
+
+| Run | 设置 | joint acc | speed F1 | path F1 | parse fail |
+|---|---|---:|---:|---:|---:|
+| `qwen3b_lora_rank16_q7_orpo_1epoch` | Qwen3B + LoRA r16 + q7 偏好 ORPO | 0.829 | **0.460** | 0.367 | 0.000 |
+| `qwen3b_single_lora_rank16_cot_schema_2epoch` | Qwen3B + CoT schema + LoRA r16 | 0.764 | **0.460** | 0.377 | 0.000 |
+| `qwen3b_lora_rank16_balanced_subset_2epoch` | Qwen3B + balanced subset + LoRA r16 | 0.729 | 0.446 | **0.399** | 0.000 |
+| `qwen3b_dora_rank32_balanced_subset_2epoch` | Qwen3B + balanced subset + DoRA r32 | 0.685 | 0.447 | 0.287 | 0.000 |
+| `qwen2_5_vl_3b_zeroshot` | Qwen3B zero-shot | 0.708 | 0.233 | 0.282 | 0.000 |
+| `qwen2_5_vl_7b_zeroshot` | Qwen7B zero-shot | 0.162 | 0.117 | 0.170 | 0.200 |
+
+主要观察：
+
+- 原始高 joint accuracy 很多来自多数类偏置；严格解析后，macro-F1 才能反映真实能力。
+- `balanced_subset` 比全量上采样更稳定；全量 `upsample` 会过度矫正，容易把多数类带崩。
+- 训练步数比一开始预期更关键；80 step 基本欠拟合，300 step 起有效，2 epoch 更稳。
+- `ACCELERATE` 和变道样本极少，且单帧本身难判，是当前数据上限而不是单纯模型问题。
+- q7 轨迹离线构造偏好数据后，ORPO 能作为轻量 RLHF/偏好优化实验，主要改善校准。
+
+## 仓库结构
+
+```text
 AILM/
-├── pyproject.toml            # pip install -e . ；提供 `autodrive` 命令
-├── configs/                  # YAML 配置，取代旧的一堆 shell 脚本
-│   ├── base.yaml             # 全局默认
-│   ├── models/               # 每个 VLM 一份（qwen / deepseek / gemma3n / kimi / ...）
-│   ├── peft/                 # lora / qlora / dora / ia3
-│   ├── train/                # sft / dpo / orpo / kto / reward
-│   └── experiments/          # 组合 model×peft×algo 的对比实验
+├── pyproject.toml
+├── README.md
+├── configs/
+│   ├── base.yaml
+│   ├── autodl.yaml
+│   ├── models/          # Qwen / Gemma / DeepSeek / Kimi 模型配置
+│   ├── peft/            # LoRA / QLoRA / DoRA / IA3
+│   ├── train/           # SFT / DPO / ORPO / KTO / reward
+│   └── experiments/     # Exp1-Exp9 和补充实验配置
 ├── src/autodrive/
-│   ├── registry.py           # 通用注册表（可插拔的基础）
-│   ├── config.py             # OmegaConf 多文件合并 + CLI override
-│   ├── models/               # ModelAdapter 抽象 + 各 VLM 适配器（架构核心）
-│   ├── peft_methods.py       # build_peft_config(): lora/qlora/dora/ia3
-│   ├── data/                 # labels(唯一一份) / tasks / 视觉采样 / dataset / collator / preference
-│   ├── train/                # runner 分发 → sft / rlhf / reward
-│   ├── inference.py          # 走 ModelAdapter 的推理
-│   ├── eval/                 # metrics + plots
-│   ├── experiments.py        # 对比实验运行器
-│   └── cli.py                # 单一入口 autodrive {prepare,train,infer,eval,experiment}
-├── scripts/
-│   ├── run_autodl.sh         # AutoDL 统一入口（环境准备后转调 autodrive）
-│   ├── setup_env.sh
-│   └── compress_suscape.py
-├── tests/                    # CPU 冒烟测试
-└── legacy/                   # 旧脚本（迁移参考，完成后删除）
+│   ├── cli.py
+│   ├── config.py
+│   ├── experiments.py
+│   ├── inference.py
+│   ├── models/          # ModelAdapter 抽象与各 VLM 适配器
+│   ├── data/            # 标签、视觉采样、数据集、偏好数据构造
+│   ├── train/           # SFT 与偏好类 RLHF
+│   └── eval/            # 严格解析、指标、混淆矩阵、LLM judge
+├── scripts/             # AutoDL 启动、实验批跑、汇总脚本
+├── docs/                # 报告、结果表、讲稿与交接记录
+├── tests/               # CPU 冒烟测试
+├── data/.gitkeep        # 本地生成数据目录，占位不提交内容
+├── data_rlhf/.gitkeep   # 偏好数据目录，占位不提交内容
+└── output/.gitkeep      # 实验输出目录，占位不提交内容
 ```
 
-### 可插拔的关键：ModelAdapter
-
-每个 VLM 的全部差异（模型类、processor、message 构造、视觉信息提取、LoRA target、
-loss-mask marker、设备/量化加载）封装进一个 `ModelAdapter` 子类。训练/推理/评估只依赖抽象基类，
-所以**新增模型 = 加一个适配器 + 一份 YAML，核心代码零改动**。
-
-新增模型三步：
-1. 在 `src/autodrive/models/` 新建 `xxx.py`，实现 `XxxAdapter(ModelAdapter)` 并 `@MODELS.register("xxx")`
-2. 在 `src/autodrive/models/__init__.py` import 该模块（触发注册）
-3. 加一份 `configs/models/xxx.yaml`
-
-> DeepSeek-VL / Gemma 3n E4B / Kimi-VL 已留好带 TODO 的适配器骨架与占位 config，下载权重后填实即可。
-
-## 任务说明
-
-### 核心任务：q6 —— 速度 + 路径决策预测
-
-**输入**：6 视角摄像头图像（或时序帧序列）+ 当前速度 + 导航指令
-**输出**：SPEED + PATH 决策
-
-- SPEED：KEEP / ACCELERATE / DECELERATE / STOP
-- PATH：STRAIGHT / RIGHT_TURN / LEFT_TURN / RIGHT_CHANGE / LEFT_CHANGE
-
-**标签分布**（12,912 条，类别高度不均衡 → 训练需关注少数类）：
-
-| 标签 | 数量 | 占比 |
-|------|------|------|
-| KEEP, STRAIGHT | 9,752 | 75.5% |
-| STOP, STRAIGHT | 1,434 | 11.1% |
-| KEEP, RIGHT_TURN | 601 | 4.7% |
-| KEEP, LEFT_TURN | 560 | 4.3% |
-| DECELERATE, STRAIGHT | 177 | 1.4% |
-| KEEP, RIGHT_CHANGE | 122 | 0.9% |
-| KEEP, LEFT_CHANGE | 116 | 0.9% |
-| 其他 | 150 | 1.2% |
-
-### 辅助任务
-- q3：决策解释（多视角 → 自然语言解释）
-- q4：交通灯识别（前视图 → Red/Green/Yellow/None）
-- 数据集中实际还包含 q1/q2/q5/q7/q8/q9（+q5_front），可按需在 `data/tasks.py` 登记扩展。
-
-## 数据集（SuScape）
-
-- **1075 个场景**，每场景 6 相机（front / front_left / front_right / rear / rear_left / rear_right）。
-- 每相机约 **15 帧 @1Hz**（时间戳间隔 1s）→ 天然支持**视频序列 / 抽帧**：在 QA 锚点帧附近取一个时间窗即一段 clip。
-- QA 的 `image` 字段只存 **front 锚点帧**路径，其余 5 视角由同场景兄弟目录重建。
-- 原始路径是相对的 `../../suscape_scenes/...`，需 `data.fix_paths: true` 转绝对路径。
-
-AutoDL 上的实际位置（见 `configs/` 里的 autodl 覆盖）：
-- 数据：`/root/autodl-fs/suscape_qa_sharegpt/`、`/root/autodl-fs/suscape_scenes/`
-- 模型：`/root/autodl-fs/hf_models/Qwen2.5-VL-7B-Instruct`（已下载）
+`data/`、`data_rlhf/`、`output/`、权重、checkpoint 和日志都被 `.gitignore` 排除。仓库只保留空目录占位，实验产物请在 AutoDL 或本地文件系统保存。
 
 ## 安装
 
 ```bash
-pip install -e .            # 基础依赖
-pip install -e ".[quant]"   # 需要 QLoRA(4-bit) 时
+pip install -e .
+pip install -e ".[dev]"      # 跑测试
+pip install -e ".[quant]"    # QLoRA 4-bit 需要 bitsandbytes
 ```
 
-## 用法（统一 CLI）
-
-配置合并顺序：`base.yaml` ← `models/*` ← `peft/*` ← `train/*` ← `--set k=v`。
+AutoDL 上建议先执行环境脚本：
 
 ```bash
-# 1. 数据预处理（抽帧 / 清洗 / 划分）
-autodrive prepare --config configs/experiments/qwen7b_lora_sft.yaml
-
-# 2. 训练（算法由配置里的 train.algo 决定：sft / dpo / orpo / kto / reward）
-autodrive train --config configs/experiments/qwen7b_lora_sft.yaml
-# 临时覆盖任意配置项：
-autodrive train --config configs/experiments/qwen7b_lora_sft.yaml --set peft.rank=64 train.lr=1e-4
-
-# 3. 推理（微调模型 / zero-shot 基线）
-autodrive infer --config configs/experiments/qwen7b_lora_sft.yaml
-
-# 4. 评估 + 对比
-autodrive eval --predictions output/.../predictions.json --task q6
-autodrive eval --compare-dirs output/eval/finetuned output/eval/baseline \
-               --compare-labels "LoRA Fine-tuned" "Zero-shot Baseline" \
-               --output-dir output/eval/comparison
-
-# 5. 跑一整组对比实验（自动汇总对比表 + 图）
-autodrive experiment --config configs/experiments/compare_peft_methods.yaml
-
-# AutoDL 上：
-bash scripts/run_autodl.sh train --config configs/experiments/qwen7b_lora_sft.yaml
+bash scripts/setup_env.sh
 ```
 
-## 对比实验设计
+数据和模型默认按 AutoDL 路径组织：
 
-作业要求至少完成一种对比；本框架两者都支持：
-- **Scheme A**：同一模型微调前后（zero-shot 基线 vs LoRA 微调）→ `configs/experiments` 里的 finetune-vs-zeroshot
-- **Scheme B**：不同模型微调后对比 → 切换 `configs/models/*`
+```text
+/root/autodl-fs/suscape_qa_sharegpt/
+/root/autodl-fs/suscape_scenes/
+/root/autodl-fs/hf_models/
+```
 
-可扫的实验维度：
+可用环境变量覆盖：
 
-| 实验 | 变量 | 说明 |
-|------|------|------|
-| Exp1 | 模型大小 | 3B vs 7B（Scheme B 的一种） |
-| Exp2 | 不同模型 | Qwen2.5-VL / DeepSeek-VL / Gemma 3n / Kimi-VL（Scheme B） |
-| Exp3 | LoRA 秩 | rank = 16 / 32 / 64 |
-| Exp4 | PEFT 方法 | LoRA / QLoRA / DoRA / IA³ |
-| Exp5 | 视觉输入 | 单前视图 / 6 视角 / 时序帧序列(video) |
-| Exp6 | 微调 vs 不微调 | LoRA vs Zero-shot（Scheme A） |
-| Exp7 | 有无文本 | 有辅助文本 vs 仅图像 |
-| Exp8 | 标签格式 | 自然语言 vs 结构化标签（q6 vs q6_simple） |
-| Exp9 | 训练算法 | SFT vs DPO / ORPO / KTO（偏好类 RLHF） |
+```bash
+export AUTODRIVE_SHAREGPT_DIR=/path/to/suscape_qa_sharegpt
+export AUTODRIVE_SCENES_DIR=/path/to/suscape_scenes
+export AUTODRIVE_MODEL_PATH=/path/to/model
+export AUTODRIVE_OUTPUT_DIR=/path/to/output/run_name
+```
 
-## 显存参考
+## 基本用法
 
-| 配置 | 显存需求 |
-|------|---------|
-| Qwen2.5-VL-3B + LoRA (rank=64, 6视角) | ~18GB |
-| Qwen2.5-VL-7B + LoRA (rank=64, 6视角) | ~35GB |
-| Qwen2.5-VL-7B + LoRA (rank=32, 6视角) | ~30GB |
-| Qwen2.5-VL-7B + LoRA (rank=64, 单视角) | ~25GB |
-| Qwen2.5-VL-7B + QLoRA (rank=64, 6视角) | ~20GB |
+所有入口统一为 `autodrive`。
 
-## 实现进度
+```bash
+# 准备数据
+autodrive prepare --config configs/experiments/q6_balanced_subset_lora_rank16_2epoch.yaml
 
-| 阶段 | 内容 | 状态 |
-|------|------|------|
-| P0 | 包脚手架 / registry / 配置骨架 | ✅ 骨架就位 |
-| P1 | ModelAdapter + Qwen 适配器 + config 合并 | ⏳ TODO |
-| P2 | 数据管道（含抽帧）+ 统一 SFT + PEFT 注册表 | ⏳ TODO |
-| P3 | 推理 + 评估 + CLI 接通 | ⏳ TODO |
-| P4 | RLHF（DPO/ORPO/KTO + reward） | ⏳ TODO |
-| P5 | 配置化收敛 + experiment 运行器 | ⏳ TODO |
-| P6 | DeepSeek/Gemma3n/Kimi 适配器实现 | ⏳ TODO |
+# SFT / ORPO / DPO 等训练，算法由 config 里的 train.algo 决定
+autodrive train --config configs/experiments/q6_balanced_subset_lora_rank16_2epoch.yaml
 
-## 常见问题
+# 推理
+autodrive infer --config configs/experiments/q6_balanced_subset_lora_rank16_2epoch.yaml
 
-### Q：显存不够怎么办？
-1. 减小 `peft.rank`（64 → 32 → 16）
-2. 改用 3B 模型（`configs/models/qwen2_5_vl_3b.yaml`）
-3. 启用 QLoRA（4-bit）：`--config ... peft/qlora` 或 `--set peft.method=qlora`
-4. 减少视觉输入（6 视角 → 仅前视图；或减少采样帧数）
-5. 减小 `model.max_pixels`
+# 评测
+autodrive eval --predictions output/.../predictions.json --task q6
 
-### Q：训练速度太慢？
-1. 安装 flash-attention：`pip install flash-attn`，并设 `model.attn_impl=flash_attention_2`
-2. 开 `train.gradient_checkpointing=true`
-3. 增大 `train.grad_accum`、减小 `train.batch_size`
+# 批量实验
+autodrive experiment --config configs/experiments/compare_lora_rank.yaml
+```
 
-### Q：如何在 Mac 上测试流程？
-Mac 没有 CUDA，无法正式训练。可以：
-1. `pip install -e ".[dev]" && pytest tests/` 跑 CPU 冒烟（配置/注册表/标签/数据管道）
-2. 正式训练在 AutoDL 等云 GPU 上跑（见 `scripts/run_autodl.sh`）
+AutoDL 上推荐通过统一脚本注入数据路径：
 
-## 本地冒烟（Mac，无需 GPU）
+```bash
+bash scripts/run_autodl.sh train --config configs/experiments/q6_balanced_subset_lora_rank16_2epoch.yaml
+bash scripts/run_autodl.sh infer --config configs/experiments/q6_balanced_subset_lora_rank16_2epoch.yaml
+bash scripts/run_autodl.sh eval --config configs/experiments/q6_balanced_subset_lora_rank16_2epoch.yaml
+```
+
+注意：`scripts/run_autodl.sh` 会追加自己的 `--set` 默认路径。为了避免覆盖顺序造成混乱，正式实验超参尽量写进 YAML 配置文件。
+
+## 实验配置
+
+本仓库覆盖的主要实验维度：
+
+| 实验 | 变量 | 代表配置 |
+|---|---|---|
+| Exp1 | 模型大小 3B vs 7B | `compare_model_size.yaml` |
+| Exp2 | 不同模型 Qwen / Gemma | `compare_zeroshot_vlms.yaml`、`gemma_e4b_*` |
+| Exp3 | LoRA rank 16 / 32 / 64 | `compare_lora_rank.yaml` |
+| Exp4 | LoRA / DoRA | `compare_lora_dora.yaml` |
+| Exp5 | 单前视图 / 6 视角 / 时序帧 | `compare_visual_input.yaml`、`qwen7b_temporal_cot_schema.yaml` |
+| Exp6 | 微调 vs zero-shot | `compare_finetune_vs_zeroshot.yaml` |
+| Exp7 | 有辅助文本 vs 仅图像 | `compare_text_ablation.yaml` |
+| Exp8 | 自然语言标签 vs 结构化标签 | `compare_label_format.yaml` |
+| Exp9 | SFT vs ORPO/DPO 偏好优化 | `compare_sft_vs_rlhf.yaml`、`q6_orpo_q7_pref_3b_lora_rank16_1epoch.yaml` |
+
+常用单 run：
+
+```bash
+# 最强 SFT baseline
+bash scripts/run_autodl.sh train --config configs/experiments/q6_balanced_subset_lora_rank16_2epoch.yaml
+
+# CoT schema
+bash scripts/run_autodl.sh train --config configs/experiments/q6_cot_schema_3b_single_lora_rank16_2epoch.yaml
+
+# q7 轨迹偏好 ORPO
+bash scripts/run_autodl.sh train --config configs/experiments/q6_orpo_q7_pref_3b_lora_rank16_1epoch.yaml
+
+# Gemma E4B
+bash scripts/run_autodl.sh train --config configs/experiments/gemma_e4b_balanced_subset_lora_rank32_2epoch.yaml
+```
+
+## 数据与标签
+
+SuScape 数据集包含 1075 个场景，每个场景 6 个相机视角。QA 的 `image` 字段通常指向 front 锚点帧，其余视角由同场景目录重建。
+
+q6 标签分布高度长尾：
+
+| 标签 | 数量 | 占比 |
+|---|---:|---:|
+| `KEEP, STRAIGHT` | 9752 | 75.5% |
+| `STOP, STRAIGHT` | 1434 | 11.1% |
+| `KEEP, RIGHT_TURN` | 601 | 4.7% |
+| `KEEP, LEFT_TURN` | 560 | 4.3% |
+| `DECELERATE, STRAIGHT` | 177 | 1.4% |
+| `KEEP, RIGHT_CHANGE` | 122 | 0.9% |
+| `KEEP, LEFT_CHANGE` | 116 | 0.9% |
+| 其他 | 150 | 1.2% |
+
+视觉输入支持：
+
+- `single`：单前视图。
+- `multiview`：6 视角。
+- `video`：锚点及之前的时序帧。
+
+时序实验必须遵守无未来帧泄漏：q6 预测未来 3 秒，所以模型输入只能使用锚点及历史帧。q7 未来轨迹只用于离线构造偏好或奖励信号，不能作为策略模型输入。
+
+## 评测
+
+规则评测在 [src/autodrive/eval/metrics.py](src/autodrive/eval/metrics.py)。
+
+```bash
+autodrive eval --predictions output/.../predictions.json --task q6
+```
+
+输出包括：
+
+- `metrics.json`
+- `cm_speed.png`
+- `cm_path.png`
+- `cm_joint.png`
+
+结果汇总：
+
+```bash
+python scripts/summarize_experiments.py --output-root output/experiments
+python scripts/rebuild_comparisons.py --output-root output/experiments
+```
+
+## 开发说明
+
+ModelAdapter 隔离不同 VLM 的差异。新增模型通常只需要：
+
+1. 在 `src/autodrive/models/` 下实现一个 `ModelAdapter` 子类。
+2. 在 `src/autodrive/models/__init__.py` import 触发注册。
+3. 添加一份 `configs/models/*.yaml`。
+4. 写一个或多个 `configs/experiments/*.yaml` 组合模型、PEFT 和训练算法。
+
+本地 Mac 可跑 CPU 冒烟测试：
 
 ```bash
 pip install -e ".[dev]"
 pytest tests/
 ```
+
+训练和推理建议在 GPU 机器上跑。4090 24GB 可跑 Qwen2.5-VL-3B LoRA/DoRA；7B、多视角和视频输入更建议 QLoRA 或更大显存。A 系卡若可安装 `flash-attn`，可将配置中的 `model.attn_impl` 设为 `flash_attention_2`。
+
+## 版本库约定
+
+不要提交以下内容：
+
+- 原始数据、预处理数据、偏好数据。
+- 模型权重、LoRA adapter、checkpoint。
+- 训练日志、wandb/runs、实验输出图表和预测 JSON。
+- 临时 Office 文件。
+
+这些内容已由 `.gitignore` 排除。需要保留目录结构时，只提交 `.gitkeep`。
