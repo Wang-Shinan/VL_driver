@@ -4,36 +4,36 @@
 
 ## 1. 总表(按 speed macro-F1 降序)
 
-| Run | 任务 | 模型 | 视觉 | 均衡 | PEFT | rank | steps | joint acc | speed acc | path acc | **speed F1** | **path F1** | parse fail |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| qwen3b_lora_rank16_q7_orpo_1epoch | q6 | Qwen3B | single | balanced_subset | lora | 16 | 150 | 0.829 | 0.925 | 0.898 | **0.460** | **0.367** | 0.000 |
-| qwen3b_single_lora_rank16_cot_schema_2 | q6_cot_schema | Qwen3B | single | balanced_subset | lora | 16 | 254 | 0.764 | 0.869 | 0.881 | **0.460** | **0.377** | 0.000 |
-| qwen3b_dora_rank32_balanced_subset_2ep | q6 | Qwen3B | single | balanced_subset | dora | 32 | 4070 | 0.685 | 0.934 | 0.738 | **0.447** | **0.287** | 0.000 |
-| qwen3b_dora_rank32_balanced_subset | q6 | Qwen3B | single | balanced_subset | dora | 32 | 300 | 0.620 | 0.935 | 0.667 | **0.446** | **0.269** | 0.000 |
-| qwen3b_lora_rank16_q7_orpo_smoke | q6 | Qwen3B | single | balanced_subset | lora | 16 | 120 | 0.744 | 0.932 | 0.797 | **0.446** | **0.396** | 0.000 |
-| qwen3b_lora_rank16_balanced_subset_2ep | q6 | Qwen3B | single | balanced_subset | lora | 16 | 4070 | 0.729 | 0.928 | 0.787 | **0.446** | **0.399** | 0.000 |
-| qwen3b_lora_rank64_balanced_subset | q6 | Qwen3B | single | balanced_subset | lora | 64 | 300 | 0.346 | 0.935 | 0.370 | **0.440** | **0.176** | 0.000 |
-| qwen3b_lora_rank16_balanced_subset | q6 | Qwen3B | single | balanced_subset | lora | 16 | 300 | 0.732 | 0.936 | 0.781 | **0.440** | **0.319** | 0.000 |
-| qwen3b_lora_rank32_balanced_subset | q6 | Qwen3B | single | balanced_subset | lora | 32 | 300 | 0.522 | 0.935 | 0.553 | **0.440** | **0.251** | 0.000 |
-| gemma_e4b_lora_rank32_balanced_subset_ | q6 | Gemma-E4B | single | balanced_subset | lora | 32 | 4070 | 0.730 | 0.800 | 0.894 | **0.308** | **0.340** | 0.082 |
-| qwen3b_lora_q6_reason_unbalanced_singl | q6_reason | Qwen3B | single | none | lora | 32 | 80 | 0.762 | 0.855 | 0.884 | **0.308** | **0.331** | 0.001 |
-| qwen7b_video4f_cot_schema | q6 | Qwen7B | video | none | lora | 32 | zs | 0.766 | 0.871 | 0.885 | **0.286** | **0.262** | 0.000 |
-| gemma4_e4b_zeroshot | q6 | Gemma-E4B | multiview | none | lora | 32 | zs | 0.764 | 0.865 | 0.888 | **0.281** | **0.292** | 0.000 |
-| gemma_e4b_lora_rank32_cot_schema_2epoc | q6_cot_schema | Gemma-E4B | single | balanced_subset | lora | 32 | 4070 | 0.769 | 0.850 | 0.905 | **0.269** | **0.403** | 0.000 |
-| qwen3b_multiview | q6 | Qwen3B | multiview | none | lora | 32 | zs | 0.730 | 0.808 | 0.881 | **0.244** | **0.251** | 0.000 |
-| qwen3b_q6_simple | q6_simple | Qwen3B | multiview | none | lora | 32 | zs | 0.727 | 0.808 | 0.884 | **0.240** | **0.283** | 0.000 |
-| qwen3b_image_only | q6 | Qwen3B | multiview | none | lora | 32 | zs | 0.594 | 0.664 | 0.881 | **0.236** | **0.187** | 0.000 |
-| qwen3b_video_front_4f | q6 | Qwen3B | video | none | lora | 32 | zs | 0.721 | 0.791 | 0.885 | **0.234** | **0.271** | 0.000 |
-| qwen2_5_vl_3b_zeroshot | q6 | Qwen3B | multiview | none | lora | 32 | zs | 0.708 | 0.782 | 0.883 | **0.233** | **0.282** | 0.000 |
-| qwen2_5_vl_3b_zeroshot | q6 | Qwen3B | multiview | none | lora | 32 | zs | 0.708 | 0.782 | 0.883 | **0.233** | **0.282** | 0.000 |
-| qwen3b_with_text | q6 | Qwen3B | multiview | none | lora | 32 | zs | 0.708 | 0.782 | 0.883 | **0.233** | **0.282** | 0.000 |
-| qwen3b_q6_natural | q6 | Qwen3B | multiview | none | lora | 32 | zs | 0.708 | 0.782 | 0.883 | **0.233** | **0.282** | 0.000 |
-| qwen3b_single_front | q6 | Qwen3B | single | none | lora | 32 | zs | 0.708 | 0.782 | 0.883 | **0.233** | **0.282** | 0.000 |
-| gemma_e4b_lora_rank32_balanced_subset | q6 | Gemma-E4B | single | balanced_subset | lora | 32 | 300 | 0.764 | 0.855 | 0.898 | **0.231** | **0.351** | 0.008 |
-| qwen3b_lora_q6_reason_balanced_single | q6_reason | Qwen3B | single | upsample | lora | 32 | 80 | 0.082 | 0.173 | 0.786 | **0.210** | **0.302** | 0.001 |
-| qwen3b_lora_q6_balanced_single | q6 | Qwen3B | single | upsample | lora | 32 | 80 | 0.004 | 0.127 | 0.039 | **0.184** | **0.016** | 0.000 |
-| qwen2_5_vl_7b_zeroshot | q6 | Qwen7B | multiview | none | lora | 32 | zs | 0.162 | 0.184 | 0.711 | **0.117** | **0.170** | 0.200 |
-| qwen2_5_vl_7b_zeroshot | q6 | Qwen7B | multiview | none | lora | 32 | zs | 0.162 | 0.184 | 0.711 | **0.117** | **0.170** | 0.200 |
+| Run                                    | 任务            | 模型        | 视觉        | 均衡              | PEFT | rank | steps | joint acc | speed acc | path acc | **speed F1** | **path F1** | parse fail |
+| -------------------------------------- | ------------- | --------- | --------- | --------------- | ---- | ---- | ----- | --------- | --------- | -------- | ------------ | ----------- | ---------- |
+| qwen3b_lora_rank16_q7_orpo_1epoch      | q6            | Qwen3B    | single    | balanced_subset | lora | 16   | 150   | 0.829     | 0.925     | 0.898    | **0.460**    | **0.367**   | 0.000      |
+| qwen3b_single_lora_rank16_cot_schema_2 | q6_cot_schema | Qwen3B    | single    | balanced_subset | lora | 16   | 254   | 0.764     | 0.869     | 0.881    | **0.460**    | **0.377**   | 0.000      |
+| qwen3b_dora_rank32_balanced_subset_2ep | q6            | Qwen3B    | single    | balanced_subset | dora | 32   | 4070  | 0.685     | 0.934     | 0.738    | **0.447**    | **0.287**   | 0.000      |
+| qwen3b_dora_rank32_balanced_subset     | q6            | Qwen3B    | single    | balanced_subset | dora | 32   | 300   | 0.620     | 0.935     | 0.667    | **0.446**    | **0.269**   | 0.000      |
+| qwen3b_lora_rank16_q7_orpo_smoke       | q6            | Qwen3B    | single    | balanced_subset | lora | 16   | 120   | 0.744     | 0.932     | 0.797    | **0.446**    | **0.396**   | 0.000      |
+| qwen3b_lora_rank16_balanced_subset_2ep | q6            | Qwen3B    | single    | balanced_subset | lora | 16   | 4070  | 0.729     | 0.928     | 0.787    | **0.446**    | **0.399**   | 0.000      |
+| qwen3b_lora_rank64_balanced_subset     | q6            | Qwen3B    | single    | balanced_subset | lora | 64   | 300   | 0.346     | 0.935     | 0.370    | **0.440**    | **0.176**   | 0.000      |
+| qwen3b_lora_rank16_balanced_subset     | q6            | Qwen3B    | single    | balanced_subset | lora | 16   | 300   | 0.732     | 0.936     | 0.781    | **0.440**    | **0.319**   | 0.000      |
+| qwen3b_lora_rank32_balanced_subset     | q6            | Qwen3B    | single    | balanced_subset | lora | 32   | 300   | 0.522     | 0.935     | 0.553    | **0.440**    | **0.251**   | 0.000      |
+| gemma_e4b_lora_rank32_balanced_subset_ | q6            | Gemma-E4B | single    | balanced_subset | lora | 32   | 4070  | 0.730     | 0.800     | 0.894    | **0.308**    | **0.340**   | 0.082      |
+| qwen3b_lora_q6_reason_unbalanced_singl | q6_reason     | Qwen3B    | single    | none            | lora | 32   | 80    | 0.762     | 0.855     | 0.884    | **0.308**    | **0.331**   | 0.001      |
+| qwen7b_video4f_cot_schema              | q6            | Qwen7B    | video     | none            | lora | 32   | zs    | 0.766     | 0.871     | 0.885    | **0.286**    | **0.262**   | 0.000      |
+| gemma4_e4b_zeroshot                    | q6            | Gemma-E4B | multiview | none            | lora | 32   | zs    | 0.764     | 0.865     | 0.888    | **0.281**    | **0.292**   | 0.000      |
+| gemma_e4b_lora_rank32_cot_schema_2epoc | q6_cot_schema | Gemma-E4B | single    | balanced_subset | lora | 32   | 4070  | 0.769     | 0.850     | 0.905    | **0.269**    | **0.403**   | 0.000      |
+| qwen3b_multiview                       | q6            | Qwen3B    | multiview | none            | lora | 32   | zs    | 0.730     | 0.808     | 0.881    | **0.244**    | **0.251**   | 0.000      |
+| qwen3b_q6_simple                       | q6_simple     | Qwen3B    | multiview | none            | lora | 32   | zs    | 0.727     | 0.808     | 0.884    | **0.240**    | **0.283**   | 0.000      |
+| qwen3b_image_only                      | q6            | Qwen3B    | multiview | none            | lora | 32   | zs    | 0.594     | 0.664     | 0.881    | **0.236**    | **0.187**   | 0.000      |
+| qwen3b_video_front_4f                  | q6            | Qwen3B    | video     | none            | lora | 32   | zs    | 0.721     | 0.791     | 0.885    | **0.234**    | **0.271**   | 0.000      |
+| qwen2_5_vl_3b_zeroshot                 | q6            | Qwen3B    | multiview | none            | lora | 32   | zs    | 0.708     | 0.782     | 0.883    | **0.233**    | **0.282**   | 0.000      |
+| qwen2_5_vl_3b_zeroshot                 | q6            | Qwen3B    | multiview | none            | lora | 32   | zs    | 0.708     | 0.782     | 0.883    | **0.233**    | **0.282**   | 0.000      |
+| qwen3b_with_text                       | q6            | Qwen3B    | multiview | none            | lora | 32   | zs    | 0.708     | 0.782     | 0.883    | **0.233**    | **0.282**   | 0.000      |
+| qwen3b_q6_natural                      | q6            | Qwen3B    | multiview | none            | lora | 32   | zs    | 0.708     | 0.782     | 0.883    | **0.233**    | **0.282**   | 0.000      |
+| qwen3b_single_front                    | q6            | Qwen3B    | single    | none            | lora | 32   | zs    | 0.708     | 0.782     | 0.883    | **0.233**    | **0.282**   | 0.000      |
+| gemma_e4b_lora_rank32_balanced_subset  | q6            | Gemma-E4B | single    | balanced_subset | lora | 32   | 300   | 0.764     | 0.855     | 0.898    | **0.231**    | **0.351**   | 0.008      |
+| qwen3b_lora_q6_reason_balanced_single  | q6_reason     | Qwen3B    | single    | upsample        | lora | 32   | 80    | 0.082     | 0.173     | 0.786    | **0.210**    | **0.302**   | 0.001      |
+| qwen3b_lora_q6_balanced_single         | q6            | Qwen3B    | single    | upsample        | lora | 32   | 80    | 0.004     | 0.127     | 0.039    | **0.184**    | **0.016**   | 0.000      |
+| qwen2_5_vl_7b_zeroshot                 | q6            | Qwen7B    | multiview | none            | lora | 32   | zs    | 0.162     | 0.184     | 0.711    | **0.117**    | **0.170**   | 0.200      |
+| qwen2_5_vl_7b_zeroshot                 | q6            | Qwen7B    | multiview | none            | lora | 32   | zs    | 0.162     | 0.184     | 0.711    | **0.117**    | **0.170**   | 0.200      |
 
 ## 2. SPEED 各类召回率(recall)
 

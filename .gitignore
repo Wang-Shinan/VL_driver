@@ -1,7 +1,23 @@
-# 运行时生成
-data/
-output/
+# 运行时生成：目录保留，内容不进 git
+data/**
+output/**
+data_rlhf/**
+!data/.gitkeep
+!output/.gitkeep
+!output/experiments/
+!output/experiments/.gitkeep
+!data_rlhf/.gitkeep
+
+# 权重 / checkpoint / 日志
 *.log
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoint-*/
+wandb/
+runs/
 
 # Python
 __pycache__/
@@ -18,3 +34,4 @@ dist/
 
 # OS
 .DS_Store
+.~*
